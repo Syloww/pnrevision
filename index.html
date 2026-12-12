@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111e">
+  <meta name="description" content="Outil personnel de révision pour le concours de gardien de la paix : hiérarchie, institution, français et anglais.">
+  <title>Préparation Concours Police Nationale</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 42 10 V24c0 10-7.2 16.8-18 21C13.2 40.8 6 34 6 24V10L24 3Z" fill="#102844" stroke="#d5dbe3" stroke-width="1.6"/>
+          <path d="M24 8 36 13 V24c0 7-5 12-12 15V8Z" fill="#1d4e89"/>
+          <path d="M24 8 12 13 V24c0 7 5 12 12 15V8Z" fill="#0c2340"/>
+          <rect x="22.2" y="14" width="3.6" height="16" fill="#ed2939"/>
+        </svg>
+        <span>
+          <span class="brand-title">Prépa PN</span>
+          <span class="brand-sub">Gardien de la paix</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="nav" id="menu" aria-label="Rubriques">
+        <a href="#/" data-nav="">Accueil</a>
+        <a href="#/institution" data-nav="institution">Institution</a>
+        <a href="#/francais" data-nav="francais">Français</a>
+        <a href="#/anglais" data-nav="anglais">Anglais</a>
+        <a href="#/flashcards" data-nav="flashcards">Flashcards</a>
+        <a href="#/qcm" data-nav="qcm">QCM</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" class="wrap page" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Outil personnel de révision pour le concours de gardien de la paix. Il n’a aucune valeur officielle et ne remplace pas les textes publiés au Journal officiel.</p>
+      <details class="sources">
+        <summary>Sources des fiches institutionnelles</summary>
+        <ul>
+          <li>Police nationale, pages « Corps et grades » et « Notre organisation ».</li>
+          <li>Code de la sécurité intérieure, articles L. 411-1, R. 411-2, L. 421-1, L. 421-2 et L. 511-1.</li>
+          <li>Code de procédure pénale, articles 16, 20 et 21, en vigueur jusqu’à la refonte prévue au 1<sup>er</sup> janvier 2029.</li>
+          <li>Décret n° 2004-1439 du 23 décembre 2004 (corps d’encadrement et d’application), modifié par le décret n° 2023-676 du 28 juillet 2023.</li>
+          <li>Statuts du corps de commandement et du corps de conception et de direction ; décret n° 2013-728 du 12 août 2013, article 6.</li>
+          <li>Décret n° 2023-1013 du 2 novembre 2023 (services déconcentrés) et arrêté du 29 juin 2023 (administration centrale).</li>
+          <li>Arrêté du 9 décembre 2019 relatif aux insignes et uniformes, pour la structure des galons.</li>
+        </ul>
+        <p>Contenu relu en décembre 2026. Les schémas d’insignes sont pédagogiques : ils indiquent le nombre de galons, le métal et les feuilles de chêne, sans reproduire le dessin réglementaire. Les compagnies républicaines de sécurité portent ces galons sur un fond bleu différent.</p>
+      </details>
+    </div>
+  </footer>
+  <script src="js/util.js" defer></script>
+  <script src="js/insignia.js" defer></script>
+  <script src="js/data/catalogue.js" defer></script>
+  <script src="js/data/grades.js" defer></script>
+  <script src="js/data/institution.js" defer></script>
+  <script src="js/data/francais.js" defer></script>
+  <script src="js/data/anglais.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

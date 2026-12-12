@@ -1,0 +1,15 @@
+{
+  "name": "Préparation Concours Police Nationale",
+  "short_name": "Prépa PN",
+  "description": "Révision personnelle pour le concours de gardien de la paix.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "fr",
+  "background_color": "#07111e",
+  "theme_color": "#07111e",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
