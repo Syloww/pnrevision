@@ -68,7 +68,7 @@
         const ok = picked === question.answer;
         const feedback = container.querySelector(".feedback");
         feedback.hidden = false;
-        feedback.className = "feedback " + (ok ? "feedback-ok" : "feedback-bad");
+        feedback.className = "feedback is-on " + (ok ? "feedback-ok" : "feedback-bad");
         feedback.innerHTML =
           "<p><strong>" + (ok ? "Bonne réponse." : "Ce n’est pas la bonne réponse.") + "</strong></p>" +
           '<p class="explain">' + PN.esc(question.explanation) + "</p>";
@@ -111,7 +111,7 @@
         }
 
         container.innerHTML =
-          '<article class="quiz panel">' +
+          '<article class="quiz panel is-asking">' +
           '<p class="quiz-meta">' + PN.esc(meta) + "</p>" +
           (opts.title ? '<p class="kicker">' + PN.esc(opts.title) + "</p>" : "") +
           passageHtml(question) +
@@ -138,7 +138,7 @@
               input.setAttribute("aria-invalid", "true");
               const feedback = container.querySelector(".feedback");
               feedback.hidden = false;
-              feedback.className = "feedback";
+              feedback.className = "feedback is-on";
               feedback.innerHTML = "<p>Écrivez une réponse, ou affichez la correction.</p>";
               return;
             }
@@ -151,7 +151,7 @@
             container.querySelector("[data-reveal]").disabled = true;
             const feedback = container.querySelector(".feedback");
             feedback.hidden = false;
-            feedback.className = "feedback " + (ok ? "feedback-ok" : "feedback-bad");
+            feedback.className = "feedback is-on " + (ok ? "feedback-ok" : "feedback-bad");
             const shown = question.answers.join(" · ");
             feedback.innerHTML =
               "<p><strong>" + (ok ? "Bonne réponse." : "Réponse attendue : " + PN.esc(shown) + ".") + "</strong></p>" +

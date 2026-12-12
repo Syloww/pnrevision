@@ -49,6 +49,12 @@
     title.focus({ preventScroll: true });
   }
 
+  function playEnter() {
+    main.classList.remove("is-entering");
+    void main.offsetWidth;
+    main.classList.add("is-entering");
+  }
+
   function subnavInstitution(current) {
     const items = [
       ["", "Hiérarchie"],
@@ -368,6 +374,7 @@
     } else {
       main.innerHTML = "<h1>Page introuvable</h1><p><a href=\"#/\">Retour à l’accueil</a></p>";
     }
+    playEnter();
     focusTitle();
   }
 

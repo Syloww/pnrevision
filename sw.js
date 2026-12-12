@@ -1,4 +1,4 @@
-const CACHE = "prepa-pn-v1";
+const CACHE = "prepa-pn-v2";
 const ASSETS = [
   "./",
   "./index.html",
