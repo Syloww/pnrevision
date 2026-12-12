@@ -39,6 +39,24 @@
         return state.items[state.index];
       }
 
+      function setProgress(done) {
+        const total = state.items.length || 1;
+        const ratio = Math.round(((state.index + (done ? 1 : 0)) / total) * 100);
+        const bar = container.querySelector(".lesson-bar");
+        if (!bar) return;
+        bar.setAttribute("aria-valuenow", String(ratio));
+        const span = bar.querySelector("span");
+        if (span) span.style.width = ratio + "%";
+      }
+
+      function revealAnswer() {
+        if (!window.matchMedia("(max-width: 999px)").matches) return;
+        const node = container.querySelector(".choice.is-right") || container.querySelector(".cloze");
+        if (!node) return;
+        const top = window.scrollY + node.getBoundingClientRect().top - 96;
+        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      }
+
       function showEnd() {
         container.innerHTML =
           '<section class="endcard panel">' +
@@ -73,6 +91,8 @@
           "<p><strong>" + (ok ? "Bonne réponse." : "Ce n’est pas la bonne réponse.") + "</strong></p>" +
           '<p class="explain">' + PN.esc(question.explanation) + "</p>";
         container.querySelector("[data-next]").hidden = false;
+        setProgress(true);
+        revealAnswer();
       }
 
       function draw() {
@@ -86,6 +106,7 @@
           "Question " + (state.index + 1) + " sur " + state.items.length +
           " · " + PN.themeLabel(question.subject, question.theme) +
           " · " + PN.difficultyLabel(question.difficulty);
+        const ratio = state.items.length ? Math.round((state.index / state.items.length) * 100) : 0;
 
         let body = "";
         if (question.type === "cloze") {
@@ -111,15 +132,17 @@
         }
 
         container.innerHTML =
+          '<div class="lesson-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + ratio + '" aria-label="Avancement de l’exercice"><span style="width:' + ratio + '%"></span></div>' +
           '<article class="quiz panel is-asking">' +
           '<p class="quiz-meta">' + PN.esc(meta) + "</p>" +
           (opts.title ? '<p class="kicker">' + PN.esc(opts.title) + "</p>" : "") +
           passageHtml(question) +
           "<h2>" + PN.esc(question.prompt) + "</h2>" +
           body +
+          '<div class="answer-sheet">' +
           '<div class="feedback" role="status" hidden></div>' +
-          '<div class="btn-row"><button type="button" class="btn btn-primary" data-next hidden>Question suivante</button></div>' +
-          "</article>";
+          '<div class="btn-row"><button type="button" class="btn btn-primary" data-next hidden>Continuer</button></div>' +
+          "</div></article>";
 
         const next = container.querySelector("[data-next]");
         next.addEventListener("click", function () {
@@ -157,6 +180,8 @@
               "<p><strong>" + (ok ? "Bonne réponse." : "Réponse attendue : " + PN.esc(shown) + ".") + "</strong></p>" +
               '<p class="explain">' + PN.esc(question.explanation) + "</p>";
             next.hidden = false;
+            setProgress(true);
+            revealAnswer();
           };
           container.querySelector("[data-check]").addEventListener("click", function () {
             check(false);

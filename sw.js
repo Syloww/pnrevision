@@ -1,4 +1,4 @@
-const CACHE = "prepa-pn-v2";
+const CACHE = "prepa-pn-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -17,6 +17,8 @@ const ASSETS = [
   "./assets/favicon.svg",
   "./assets/icon-192.png",
   "./assets/icon-512.png",
+  "./assets/icon-maskable-192.png",
+  "./assets/icon-maskable-512.png",
   "./assets/source-sans-3-400.woff2",
   "./assets/source-sans-3-600.woff2",
   "./assets/source-sans-3-700.woff2",
@@ -24,6 +26,10 @@ const ASSETS = [
   "./assets/outfit-600.woff2",
   "./assets/outfit-700.woff2"
 ];
+
+function isShell(url) {
+  return url.pathname.endsWith("/") || /\.(html|css|js|webmanifest)$/.test(url.pathname);
+}
 
 self.addEventListener("install", function (event) {
   event.waitUntil(caches.open(CACHE).then(function (cache) {
@@ -46,6 +52,20 @@ self.addEventListener("fetch", function (event) {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (isShell(url)) {
+    event.respondWith(
+      fetch(request).then(function (response) {
+        const copy = response.clone();
+        caches.open(CACHE).then(function (cache) { cache.put(request, copy); }).catch(function () {});
+        return response;
+      }).catch(function () {
+        return caches.match(request).then(function (hit) {
+          return hit || caches.match("./index.html");
+        });
+      })
+    );
+    return;
+  }
   event.respondWith(
     caches.match(request).then(function (hit) {
       return hit || fetch(request).then(function (response) {

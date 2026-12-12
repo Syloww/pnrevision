@@ -3,8 +3,6 @@
 
   const PN = (root.PN = root.PN || {});
   const main = document.getElementById("contenu");
-  const menuButton = document.querySelector(".nav-toggle");
-  const menu = document.getElementById("menu");
 
   const ICON = {
     institution: '<svg class="panel-icon" viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6 13 L16 6 L26 13 V26 H6 Z"/><path stroke="currentColor" stroke-width="1.7" d="M12 26 V16 H20 V26"/></svg>',
@@ -13,18 +11,6 @@
     cards: '<svg class="panel-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="7" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path stroke="currentColor" stroke-width="1.7" d="M12 4 H24 a2 2 0 0 1 2 2 V22"/></svg>',
     quiz: '<svg class="panel-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M13 13 a3 3 0 1 1 3.2 3 C15 16.2 15 18 16 18"/><circle cx="16" cy="22" r="0.8" fill="currentColor"/></svg>'
   };
-
-  menuButton.addEventListener("click", function () {
-    const open = menu.classList.toggle("is-open");
-    menuButton.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-
-  menu.addEventListener("click", function (event) {
-    if (event.target.closest("a")) {
-      menu.classList.remove("is-open");
-      menuButton.setAttribute("aria-expanded", "false");
-    }
-  });
 
   function route() {
     const raw = (location.hash || "#/").replace(/^#/, "");
@@ -142,13 +128,13 @@
       '<div class="cards-3">' +
       '<a class="panel panel-link accent-blue" href="#/institution">' + ICON.institution +
       '<p class="kicker">Rubrique</p><h2 class="panel-title">Institution et hiérarchie</h2>' +
-      '<p class="panel-text">Grades, insignes, directions, territoire, et la place de la police parmi les forces de sécurité.</p></a>' +
+      '<p class="panel-text">Grades, insignes, directions, territoire, et la place de la police parmi les forces de sécurité.</p><span class="go">Commencer</span></a>' +
       '<a class="panel panel-link accent-white" href="#/francais">' + ICON.francais +
       '<p class="kicker">Rubrique</p><h2 class="panel-title">Français</h2>' +
-      '<p class="panel-text">Orthographe, grammaire, conjugaison, accords, homophones et textes à comprendre.</p></a>' +
+      '<p class="panel-text">Orthographe, grammaire, conjugaison, accords, homophones et textes à comprendre.</p><span class="go">Commencer</span></a>' +
       '<a class="panel panel-link accent-red" href="#/anglais">' + ICON.anglais +
       '<p class="kicker">Rubrique</p><h2 class="panel-title">Anglais</h2>' +
-      '<p class="panel-text">Vocabulaire courant et policier, grammaire, traduction et compréhension écrite.</p></a>' +
+      '<p class="panel-text">Vocabulaire courant et policier, grammaire, traduction et compréhension écrite.</p><span class="go">Commencer</span></a>' +
       "</div>" +
       '<div class="section-head"><h2>Accès rapide aux flashcards</h2></div>' +
       '<div class="access-grid">' + decks + "</div>" +
