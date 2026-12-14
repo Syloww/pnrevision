@@ -52,6 +52,7 @@
       id: "homophones",
       title: "Homophones",
       intro: "Deux mots se **prononcent** pareil et ne s’**écrivent** pas pareil. On les distingue par la __fonction__, pas par l’oreille.",
+      schema: "homophones-cles",
       sections: [
         {
           kind: "method",
@@ -91,6 +92,7 @@
       id: "accords",
       title: "Accords",
       intro: "On accorde le verbe avec son **sujet**, l’adjectif avec le **nom**, et le participe passé selon l’==auxiliaire== et la ==place du COD==.",
+      schema: "participe-passe",
       sections: [
         {
           kind: "rule",
@@ -129,6 +131,7 @@
       id: "conjugaison",
       title: "Conjugaison",
       intro: "Les pièges portent sur quelques verbes très employés et sur le choix du mode après ==si== ou après ==il faut que==.",
+      schema: "si-conditionnel",
       sections: [
         {
           kind: "rule",
@@ -160,6 +163,7 @@
       id: "grammaire",
       title: "Grammaire",
       intro: "La **nature** dit ce qu’est le mot. La **fonction** dit ce qu’il fait dans la phrase. C’est la fonction qui commande l’accord.",
+      schema: "fonctions-phrase",
       sections: [
         {
           kind: "rule",
@@ -231,6 +235,7 @@
       id: "comprehension",
       title: "Compréhension",
       intro: "On répond avec le **texte**, pas avec ce que l’on sait par ailleurs. Même si un brigadier-chef peut être OPJ, la question porte sur ce que ==ce texte== dit.",
+      schema: "comprehension-methode",
       sections: [
         {
           kind: "method",

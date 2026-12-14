@@ -15,6 +15,7 @@
       id: "organisation",
       title: "Organisation de la Police nationale",
       intro: "La police nationale relève du ==ministre de l’Intérieur==. L’article **L. 411-1** du code de la sécurité intérieure le dit expressément, avec une réserve : la ==police judiciaire== s’exerce selon le code de procédure pénale, sous l’autorité des **magistrats**.",
+      schema: "directions-actives",
       sections: [
         {
           kind: "rule",
@@ -64,6 +65,7 @@
       id: "territoire",
       title: "Organisation territoriale",
       intro: "Le décret n° **2023-1013** du 2 novembre 2023 a unifié le commandement territorial. Hors préfecture de police, un ==directeur départemental== réunit les filières autrefois séparées.",
+      schema: "chaine-territoire",
       sections: [
         {
           kind: "method",
@@ -126,6 +128,7 @@
         {
           kind: "compare",
           title: "Police administrative et police judiciaire",
+          schema: "admin-judiciaire",
           paragraphs: [
             "La ==police administrative== **prévient** les troubles (ministre, préfet, maire). La ==police judiciaire== **constate** les infractions, rassemble les preuves et recherche les auteurs (sous le **procureur**, ou le juge d’instruction).",
             "Un même policier passe de l’une à l’autre selon l’==acte== : secourir / prévenir un attroupement → administrative · dresser PV d’un délit → judiciaire."
@@ -134,6 +137,7 @@
         {
           kind: "rule",
           title: "OPJ, APJ, APJA",
+          schema: "opj-apj",
           paragraphs: [
             "Trois qualités, trois articles du CPP : ==16==, ==20==, ==21==. Une ordonnance prévoit de les réécrire au **1er janvier 2029** ; jusqu’à cette date, ces articles restent applicables."
           ]
@@ -175,6 +179,7 @@
       id: "forces",
       title: "Police nationale, gendarmerie, police municipale",
       intro: "Trois forces, **trois statuts**, trois autorités. Le zonage police / gendarmerie est fixé par l’autorité administrative : il ne suffit __pas__ de dire « villes / campagnes ».",
+      schema: "trois-forces",
       sections: [
         {
           kind: "compare",
@@ -204,6 +209,7 @@
       id: "ministere",
       title: "Le ministère de l’Intérieur",
       intro: "Place ==Beauvau==. Pour le concours : savoir **qui commande qui**, et ne pas placer la police judiciaire dans le mauvais ministère.",
+      schema: "ministeres",
       sections: [
         {
           kind: "rule",

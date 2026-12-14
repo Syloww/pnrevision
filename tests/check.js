@@ -5,6 +5,7 @@ const vm = require("vm");
 const root = path.join(__dirname, "..");
 const files = [
   "js/util.js",
+  "js/schemas.js",
   "js/insignia.js",
   "js/data/catalogue.js",
   "js/data/grades.js",
@@ -110,6 +111,36 @@ PN.grades.forEach(function (grade) {
   if (!svg.includes("<svg")) fail("insigne " + grade.id);
   if (!grade.summary || !grade.duties.length || !grade.insigniaText) fail("fiche grade " + grade.id);
 });
+
+if (!PN.schema || !PN.schemaPresets) fail("moteur de schémas manquant");
+Object.keys(PN.schemaPresets).forEach(function (id) {
+  const html = PN.schema(id);
+  if (!html || html.indexOf("schema") === -1) fail("schéma vide : " + id);
+});
+function checkSchemaRef(ref, where) {
+  if (!ref) return;
+  if (typeof ref === "string") {
+    if (!PN.schemaPresets[ref]) fail("schéma inconnu " + ref + " dans " + where);
+    return;
+  }
+  if (!ref.type) fail("schéma inline sans type dans " + where);
+}
+["fichesFrancais", "fichesAnglais", "fichesInstitution"].forEach(function (key) {
+  (PN[key] || []).forEach(function (fiche) {
+    checkSchemaRef(fiche.schema, key + "/" + fiche.id);
+    (fiche.sections || []).concat(fiche.sectionsAfter || []).forEach(function (section) {
+      checkSchemaRef(section.schema, fiche.id + "/" + section.title);
+      checkSchemaRef(section.schemaAfter, fiche.id + "/" + section.title + "/after");
+    });
+  });
+});
+const schemaCount = ["fichesFrancais", "fichesAnglais", "fichesInstitution"].reduce(function (sum, key) {
+  return sum + (PN[key] || []).filter(function (fiche) {
+    return fiche.schema || (fiche.sections || []).some(function (s) { return s.schema; }) ||
+      (fiche.sectionsAfter || []).some(function (s) { return s.schema; });
+  }).length;
+}, 0);
+if (schemaCount < 10) fail("trop peu de fiches schématisées : " + schemaCount);
 
 if (errors.length) {
   console.error(errors.join("\n"));

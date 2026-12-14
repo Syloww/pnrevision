@@ -75,6 +75,10 @@
     return "";
   }
 
+  function schemaHtml(spec) {
+    return typeof PN.schema === "function" ? PN.schema(spec) : "";
+  }
+
   function sectionHtml(section, chapter) {
     const kind = section.kind || "";
     const label = kindLabel(kind);
@@ -84,10 +88,12 @@
       "<h3>" + PN.rich(section.title) + "</h3>";
     return '<section class="lesson-block' + (kind ? " kind-" + kind : "") + '">' + head +
       (section.lead ? '<p class="block-lead">' + PN.rich(section.lead) + "</p>" : "") +
+      schemaHtml(section.schema) +
       (section.paragraphs || []).map(function (p) { return "<p>" + PN.rich(p) + "</p>"; }).join("") +
       (section.list ? '<ul class="lesson-list">' + section.list.map(function (item) {
         return "<li>" + PN.rich(item) + "</li>";
       }).join("") + "</ul>" : "") +
+      schemaHtml(section.schemaAfter) +
       "</section>";
   }
 
@@ -121,6 +127,7 @@
       (chapter ? '<p class="chapter-banner"><span>Chapitre ' + chapter + "</span></p>" : "") +
       "<h2>" + PN.rich(fiche.title) + "</h2>" +
       (fiche.intro ? '<p class="fiche-intro">' + PN.rich(fiche.intro) + "</p>" : "") +
+      schemaHtml(fiche.schema) +
       sections.map(function (section, index) {
         const num = chapter && (sections.length > 1 || after.length)
           ? chapter + "." + (index + 1)
@@ -173,6 +180,7 @@
       '<p class="eyebrow">Concours de gardien de la paix</p>' +
       "<h1>Préparation Concours Police Nationale</h1>" +
       '<p class="lead">Cet outil rassemble les repères institutionnels, le français et l’anglais utiles pour préparer le concours. Ouvrez une matière : les fiches, les questions et les cartes mémoire sont immédiatement utilisables. Aucun compte n’est demandé.</p>' +
+      schemaHtml("parcours-revision") +
       "</section>" +
       '<div class="cards-3">' +
       '<a class="panel panel-link accent-blue" href="#/institution">' + ICON.institution +
@@ -219,7 +227,8 @@
 
     main.innerHTML = subnavInstitution("") +
       "<h1>Institution et hiérarchie</h1>" +
-      '<p class="lead">L’ordre à retenir va du grade le moins élevé au plus élevé. Les passages <mark class="hl">surlignés</mark> et <strong>en gras</strong> sont les points du concours. Les schémas indiquent la structure du galon, pas le dessin réglementaire.</p>' +
+      '<p class="lead">L’ordre à retenir va du grade le moins élevé au plus élevé. Les passages <mark class="hl">surlignés</mark> et <strong>en gras</strong> sont les points du concours. Les images et schémas aident à mémoriser avant le détail du texte.</p>' +
+      schemaHtml("corps-actifs") +
       '<div class="corps-grid">' + PN.corpsTextes.map(function (corps) {
         return '<article class="corps-card panel"><h2>' + PN.esc(corps.title) + "</h2><p>" + PN.rich(corps.text) + "</p></article>";
       }).join("") + "</div>" +

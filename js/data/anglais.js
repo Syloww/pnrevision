@@ -32,6 +32,7 @@
         {
           kind: "compare",
           title: "Trois vols à ne pas mélanger",
+          schema: "vols-anglais",
           list: [
             "==Theft== : vol (prendre le bien d’autrui).",
             "==Robbery== : vol **avec violence ou menace** sur une personne.",
@@ -58,6 +59,7 @@
       id: "grammaire",
       title: "Grammaire",
       intro: "Cinq mécanismes reviennent dans tous les QCM : présent, ==present perfect==, passif, modaux, comparatif.",
+      schema: "temps-anglais",
       sections: [
         {
           kind: "rule",
@@ -73,6 +75,7 @@
         {
           kind: "trap",
           title: "Modaux et comparatif",
+          schema: "modaux-anglais",
           list: [
             "`==must==` : obligation. `==must not==` : **interdiction**. `==don’t have to==` : simple absence d’obligation.",
             "Comparatif long : `more serious ==than==`. Superlatif : `the most serious`."
@@ -155,6 +158,7 @@
       id: "comprehension",
       title: "Compréhension écrite",
       intro: "Le texte court raconte une scène. On repère **qui** fait **quoi**, dans quel ordre, et on refuse toute réponse qui ==ajoute== un fait absent.",
+      schema: "comprehension-methode",
       sections: [
         {
           kind: "method",

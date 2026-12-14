@@ -1,10 +1,11 @@
-const CACHE = "prepa-pn-v5";
+const CACHE = "prepa-pn-v6";
 const ASSETS = [
   "./",
   "./index.html",
   "./css/styles.css",
   "./manifest.webmanifest",
   "./js/util.js",
+  "./js/schemas.js",
   "./js/insignia.js",
   "./js/quiz.js",
   "./js/cards.js",
