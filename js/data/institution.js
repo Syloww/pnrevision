@@ -14,98 +14,107 @@
     {
       id: "organisation",
       title: "Organisation de la Police nationale",
-      intro: "La police nationale relève du ministre de l’Intérieur. L’article L. 411-1 du code de la sécurité intérieure le dit expressément, avec une réserve : la police judiciaire s’exerce selon le code de procédure pénale, sous l’autorité des magistrats.",
+      intro: "La police nationale relève du ==ministre de l’Intérieur==. L’article **L. 411-1** du code de la sécurité intérieure le dit expressément, avec une réserve : la ==police judiciaire== s’exerce selon le code de procédure pénale, sous l’autorité des **magistrats**.",
       sections: [
         {
+          kind: "rule",
           title: "Le directeur général",
           paragraphs: [
-            "Le directeur général de la police nationale commande les directions et les services. Il est nommé en conseil des ministres. Un directeur des services actifs, qui porte le titre de directeur général adjoint, le supplée en cas d’absence."
+            "Le ==directeur général de la police nationale== (DGPN) commande les directions et les services. Il est nommé en **conseil des ministres**. Un ==directeur des services actifs==, titre de directeur général adjoint, le supplée en cas d’absence."
           ]
         },
         {
+          kind: "compare",
           title: "Directions et services actifs",
-          paragraphs: [
-            "Depuis la réforme de 2023, l’article 6 du décret du 12 août 2013 énumère les directions et services actifs placés sous le directeur général. Les anciennes directions centrales de la sécurité publique, de la police judiciaire et de la police aux frontières sont devenues des directions nationales. Elles fixent la doctrine, animent leur filière et gardent autorité sur les services qui leur sont directement rattachés. Le commandement opérationnel des échelons territoriaux relève du directeur général, sous l’autorité des préfets."
-          ],
+          lead: "Depuis 2023, plusieurs directions centrales sont devenues des ==directions nationales==. Elles fixent la doctrine ; le commandement territorial relève du DGPN, sous l’autorité des préfets.",
           list: [
-            "Inspection générale de la police nationale (IGPN) : contrôle des services et enquêtes sur les manquements.",
-            "Direction nationale de la police judiciaire (DNPJ) : stratégie de la filière judiciaire et services centraux qui traitent la criminalité la plus grave.",
-            "Direction nationale de la sécurité publique (DNSP) : la plus importante des directions actives, filière des commissariats et de la sécurité du quotidien.",
-            "Direction nationale de la police aux frontières (DNPAF) : contrôle des frontières, immigration et sûreté des flux.",
-            "Direction nationale du renseignement territorial (DNRT) : renseignement de terrain, issu de l’ancien service central du renseignement territorial. Elle ne se confond pas avec la DGSI.",
-            "Direction centrale des compagnies républicaines de sécurité (DCCRS) : elle a gardé le qualificatif « centrale ». Maintien de l’ordre et renforts.",
-            "Académie de police : recrutement et formation de la police nationale. Elle a succédé à la direction centrale du recrutement et de la formation.",
-            "Service de la protection (SDLP) : protection des hautes personnalités.",
-            "Service national de police scientifique (SNPS) : constatations et analyses. Ses personnels relèvent de corps scientifiques, pas du corps des gardiens.",
-            "RAID : unité de recherche, d’assistance, d’intervention et de dissuasion."
+            "==IGPN== : contrôle des services et enquêtes sur les manquements.",
+            "==DNPJ== : filière judiciaire et criminalité la plus grave.",
+            "==DNSP== : la plus importante des directions actives · commissariats et sécurité du quotidien.",
+            "==DNPAF== : frontières, immigration, sûreté des flux.",
+            "==DNRT== : renseignement de terrain. Elle ne se confond __pas__ avec la DGSI.",
+            "==DCCRS== : a gardé le qualificatif « centrale » · maintien de l’ordre et renforts.",
+            "==Académie de police== : recrutement et formation.",
+            "==SDLP== : protection des hautes personnalités.",
+            "==SNPS== : police scientifique · corps **scientifiques**, pas gardiens.",
+            "==RAID== : recherche, assistance, intervention, dissuasion."
           ]
         },
         {
+          kind: "remember",
           title: "Soutien et services partagés",
           paragraphs: [
-            "La direction des ressources humaines, des finances et des soutiens gère les corps, la masse salariale et l’appui. D’autres services sont rattachés à la direction générale : l’agence nationale des données de voyage, le service national des enquêtes administratives de sécurité et le service national des enquêtes d’autorisation de voyage."
-          ],
-          list: [
-            "En commun avec la gendarmerie nationale : la direction de la coopération internationale de sécurité, l’agence du numérique des forces de sécurité intérieure, et le service statistique ministériel de la sécurité intérieure."
+            "La direction des ressources humaines, des finances et des soutiens gère les corps et l’appui. Certains services sont **partagés** avec la gendarmerie : coopération internationale de sécurité, agence du numérique des forces de sécurité intérieure, service statistique ministériel."
           ]
         }
+      ],
+      retenir: [
+        "Police nationale → ministre de l’Intérieur · PJ → magistrats",
+        "==DNRT== ∈ police nationale · ==DGSI== ∉ DGPN"
       ],
       notes: [
         {
           tone: "alert",
           title: "La DGSI n’est pas une direction de la DGPN",
-          text: "La direction générale de la sécurité intérieure est le service de renseignement intérieur. Elle dépend du ministre de l’Intérieur, pas du directeur général de la police nationale. La DNRT, elle, est bien dans la police nationale."
+          text: "La ==DGSI== est le service de renseignement intérieur. Elle dépend du ministre de l’Intérieur, __pas__ du DGPN. La ==DNRT==, elle, est bien dans la police nationale."
         }
       ]
     },
     {
       id: "territoire",
       title: "Organisation territoriale",
-      intro: "Le décret n° 2023-1013 du 2 novembre 2023 a unifié le commandement territorial. Hors préfecture de police, un directeur départemental réunit les filières qui, auparavant, relevaient de directions centrales séparées.",
+      intro: "Le décret n° **2023-1013** du 2 novembre 2023 a unifié le commandement territorial. Hors préfecture de police, un ==directeur départemental== réunit les filières autrefois séparées.",
       sections: [
         {
+          kind: "method",
           title: "La chaîne, du ministre au commissariat",
+          lead: "Retenez l’ordre **du haut vers le bas**.",
           list: [
-            "Le ministre de l’Intérieur.",
-            "Le directeur général de la police nationale.",
-            "Le directeur zonal, dans chaque zone de défense et de sécurité métropolitaine sauf celle de Paris. Il anime, coordonne, oriente et contrôle les directions du territoire de sa zone.",
-            "Le directeur départemental, ou le directeur interdépartemental quand la direction couvre plusieurs départements.",
-            "La circonscription de police nationale, dont le ressort est fixé par arrêté du ministre. Elle a pris la suite de l’ancienne circonscription de sécurité publique comme échelon de base."
+            "Le ==ministre de l’Intérieur==.",
+            "Le ==DGPN==.",
+            "Le ==directeur zonal== (zones de défense, __sauf Paris__) : anime, coordonne, oriente et contrôle.",
+            "Le ==directeur départemental== (ou interdépartemental).",
+            "La ==circonscription de police nationale== : échelon de base (ex-circonscription de sécurité publique)."
           ],
           paragraphs: [
-            "Le directeur zonal et le directeur départemental sont choisis dans le corps de conception et de direction. Une direction départementale comprend un service de police judiciaire, un service de sécurité publique, un service de renseignement territorial, un service de recrutement et de formation, un service de soutien et un état-major. Un service de police aux frontières peut y être ajouté par arrêté.",
-            "Le mot « commissariat » désigne toujours le service que le public fréquente. Il s’inscrit dans cette circonscription, il n’a pas disparu avec le changement de nom de l’échelon."
+            "Le directeur zonal et le directeur départemental sont choisis dans le corps de ==conception et de direction==. Une DDPN comprend notamment PJ, sécurité publique, renseignement territorial, recrutement et formation, soutien et état-major.",
+            "Le mot **commissariat** désigne toujours le service que le public fréquente : il n’a __pas__ disparu."
           ]
         },
         {
-          title: "Paris, la petite couronne et l’outre-mer",
+          kind: "trap",
+          title: "Paris, petite couronne et outre-mer",
           paragraphs: [
-            "Il n’y a pas de direction départementale de la police nationale à Paris, dans les Hauts-de-Seine, en Seine-Saint-Denis ni dans le Val-de-Marne. Ces départements relèvent de la préfecture de police. Le préfet de police a autorité sur les services de police de ce ressort. Ce n’est pas un grade de policier : c’est un préfet.",
-            "Dans la zone de Paris, le décret maintient notamment la direction de la police aux frontières des aérodromes parisiens et une direction zonale du recrutement et de la formation.",
-            "En outre-mer, l’échelon correspondant est la direction territoriale de la police nationale, sous l’autorité du représentant de l’État.",
-            "Les préfets de département — et, dans les Bouches-du-Rhône, le préfet de police des Bouches-du-Rhône — ont autorité sur les directions départementales pour la police administrative. Le procureur et le juge d’instruction gardent la direction de la police judiciaire."
+            "Pas de DDPN à ==Paris==, ==Hauts-de-Seine==, ==Seine-Saint-Denis== ni ==Val-de-Marne== : ces départements relèvent de la ==préfecture de police==. Le **préfet de police** n’est __pas__ un grade de policier : c’est un préfet.",
+            "En outre-mer : ==direction territoriale== de la police nationale.",
+            "Les préfets ont autorité pour la ==police administrative==. Le **procureur** et le **juge d’instruction** gardent la direction de la ==police judiciaire==."
           ]
         }
+      ],
+      retenir: [
+        "Ministre → DGPN → zonal → départemental → circonscription",
+        "Paris + petite couronne = préfecture de police · pas de DDPN"
       ],
       notes: [
         {
           tone: "",
           title: "Sept zones de défense",
-          text: "Le territoire métropolitain est découpé en zones de défense et de sécurité : Paris, Nord, Ouest, Sud-Ouest, Sud, Sud-Est et Est. Les directions zonales de la police nationale existent dans toutes, sauf dans la zone de Paris, organisée à part."
+          text: "Métropole : ==Paris==, Nord, Ouest, Sud-Ouest, Sud, Sud-Est, Est. Directions zonales partout **sauf** dans la zone de Paris."
         }
       ]
     },
     {
       id: "missions",
       title: "Missions et cadre juridique",
-      intro: "L’article R. 411-2 du code de la sécurité intérieure liste les missions des fonctionnaires actifs. Elles s’exécutent dans le respect des principes républicains et du code de déontologie.",
+      intro: "L’article ==R. 411-2== du CSI liste les missions des fonctionnaires actifs. Elles s’exécutent dans le respect des principes républicains et du **code de déontologie**.",
       sections: [
         {
+          kind: "rule",
           title: "Les neuf missions de l’article R. 411-2",
           list: [
             "Protection des personnes et des biens.",
             "Prévention de la criminalité et de la délinquance.",
-            "Police administrative.",
+            "==Police administrative==.",
             "Recherche et constatation des infractions, recherche et arrestation de leurs auteurs.",
             "Recherche de renseignements.",
             "Maintien de l’ordre public.",
@@ -115,16 +124,18 @@
           ]
         },
         {
+          kind: "compare",
           title: "Police administrative et police judiciaire",
           paragraphs: [
-            "La police administrative prévient les troubles. Elle relève de l’autorité administrative : ministre, préfet, et maire dans son domaine. La police judiciaire constate les infractions, rassemble les preuves et recherche les auteurs. Elle agit sous la direction du procureur de la République, et sous celle du juge d’instruction quand une information est ouverte.",
-            "Un même policier passe de l’une à l’autre selon l’acte qu’il accomplit. Secourir une personne ou prévenir un attroupement relève de la police administrative. Dresser procès-verbal d’un délit relève de la police judiciaire."
+            "La ==police administrative== **prévient** les troubles (ministre, préfet, maire). La ==police judiciaire== **constate** les infractions, rassemble les preuves et recherche les auteurs (sous le **procureur**, ou le juge d’instruction).",
+            "Un même policier passe de l’une à l’autre selon l’==acte== : secourir / prévenir un attroupement → administrative · dresser PV d’un délit → judiciaire."
           ]
         },
         {
+          kind: "rule",
           title: "OPJ, APJ, APJA",
           paragraphs: [
-            "Trois qualités judiciaires, trois articles du code de procédure pénale. Une ordonnance du 19 novembre 2025 prévoit de les réécrire au 1er janvier 2029. Jusqu’à cette date, les articles 16, 20 et 21 restent le droit applicable."
+            "Trois qualités, trois articles du CPP : ==16==, ==20==, ==21==. Une ordonnance prévoit de les réécrire au **1er janvier 2029** ; jusqu’à cette date, ces articles restent applicables."
           ]
         }
       ],
@@ -132,77 +143,93 @@
         caption: "Qualités judiciaires utiles au concours de gardien de la paix.",
         headers: ["Qualité", "Qui", "Pouvoir à retenir"],
         rows: [
-          ["OPJ — art. 16", "Commissaires et officiers de police ; fonctionnaires du CEA nominativement désignés après avis d’une commission", "Peut décider d’une garde à vue. L’exercice réel exige un emploi qui le prévoit et l’habilitation personnelle du procureur général."],
-          ["APJ — art. 20", "Fonctionnaires actifs titulaires et stagiaires qui ne sont pas OPJ", "Seconde l’OPJ, constate les infractions, reçoit les déclarations. Ne décide pas de la garde à vue."],
-          ["APJA — art. 21", "Notamment les policiers adjoints, et les agents de police municipale", "Pouvoirs limités : constatations et relevés d’identité dans les cas prévus par la loi."]
+          ["==OPJ== — art. **16**", "Commissaires et officiers ; CEA désignés nominativement", "Peut décider d’une ==garde à vue== (+ emploi + habilitation du procureur général)."],
+          ["==APJ== — art. **20**", "Actifs titulaires et stagiaires qui ne sont pas OPJ", "Seconde l’OPJ, constate, reçoit les déclarations. __Ne décide pas__ de la GAV."],
+          ["==APJA== — art. **21**", "Policiers adjoints, agents de police municipale…", "Pouvoirs limités : constatations et relevés d’identité prévus par la loi."]
         ]
       },
       sectionsAfter: [
         {
+          kind: "method",
           title: "Devenir OPJ quand on est gardien",
           paragraphs: [
-            "Le commissaire et l’officier tiennent la qualité d’OPJ de leur corps. Le gardien, le brigadier-chef ou le major doivent être désignés par arrêté des ministres de la Justice et de l’Intérieur. Pour être habilités, ils doivent compter au moins trente mois de services depuis le début de la formation initiale, dont six mois dans un emploi d’agent de police judiciaire, et être affectés dans un service inscrit sur une liste.",
-            "En droit commun, la garde à vue dure vingt-quatre heures. Le procureur de la République est avisé dès le début et peut autoriser une prolongation de vingt-quatre heures. Des régimes particuliers allongent la mesure pour certaines infractions, avec le juge des libertés et de la détention. L’agent de police judiciaire ne prend pas ces décisions."
+            "Commissaire et officier : OPJ **de corps**. Gardien / brigadier-chef / major : désignation par arrêté (Justice + Intérieur), avec au moins **30 mois** depuis le début de la formation (dont **6 mois** en emploi d’APJ) et affectation dans un service inscrit sur une liste.",
+            "GAV de droit commun : ==24 h==, avis du procureur dès le début, prolongation possible de 24 h. L’**APJ** ne prend __pas__ ces décisions."
           ]
         },
         {
+          kind: "remember",
           title: "Déontologie et classification des infractions",
           paragraphs: [
-            "Le code de déontologie de la police nationale et de la gendarmerie nationale, dans le code de la sécurité intérieure, impose la loyauté envers les institutions républicaines, l’impartialité, la probité, le respect de la dignité et l’interdiction des traitements inhumains ou dégradants. La force n’est employée que si elle est nécessaire et proportionnée.",
-            "Le code pénal classe les infractions en contraventions, délits et crimes. La contravention est jugée par le tribunal de police. Le délit, puni d’une peine d’emprisonnement qui ne peut excéder dix ans, l’est par le tribunal correctionnel. Le crime est jugé par une juridiction criminelle, cour d’assises ou cour criminelle départementale selon les cas."
+            "Déontologie : loyauté, impartialité, probité, dignité. La force n’est employée que si elle est ==nécessaire== et ==proportionnée==.",
+            "Infractions : ==contravention== (tribunal de police) · ==délit== (correctionnel, emprisonnement ≤ 10 ans) · ==crime== (cour d’assises / cour criminelle départementale)."
           ]
         }
+      ],
+      retenir: [
+        "Administrative = prévenir · Judiciaire = constater / rechercher",
+        "OPJ art. 16 · APJ art. 20 · APJA art. 21 · GAV = décision d’OPJ"
       ]
     },
     {
       id: "forces",
       title: "Police nationale, gendarmerie, police municipale",
-      intro: "Trois forces concourent à la sécurité. Elles n’ont ni le même statut, ni le même chef, ni la même carte. Le zonage entre police et gendarmerie est fixé par l’autorité administrative : il ne suffit pas de dire que la police a les villes et la gendarmerie les campagnes.",
+      intro: "Trois forces, **trois statuts**, trois autorités. Le zonage police / gendarmerie est fixé par l’autorité administrative : il ne suffit __pas__ de dire « villes / campagnes ».",
       sections: [
         {
+          kind: "compare",
           title: "Ce qu’il faut comparer",
           paragraphs: [
-            "La gendarmerie nationale est une force armée, chargée de veiller à l’exécution des lois. La police judiciaire est l’une de ses missions essentielles. Elle assure la sécurité et l’ordre publics particulièrement dans les zones rurales et périurbaines et sur les voies de communication. Depuis 2009, elle est placée sous l’autorité du ministre de l’Intérieur pour son organisation, sa gestion et son emploi. Le ministre des Armées conserve la responsabilité de ses missions militaires. Ses grades sont des grades militaires.",
-            "Les agents de police municipale sont des fonctionnaires territoriaux. Sous l’autorité du maire, ils préviennent et surveillent le bon ordre, la tranquillité, la sécurité et la salubrité publiques sur le territoire communal (article L. 511-1). Ils constatent les contraventions que la loi leur ouvre. Ils sont agents de police judiciaire adjoints, pas officiers de police judiciaire.",
-            "Dès que le service compte au moins trois agents, ou sur demande du maire en deçà, une convention de coordination est conclue entre le maire, le préfet et le procureur de la République."
+            "La ==gendarmerie nationale== est une **force armée**. Depuis 2009 : ministre de l’==Intérieur== pour organisation, gestion et emploi ; ministre des ==Armées== pour les missions militaires. Grades **militaires**. Zone surtout rurale, périurbaine et voies de communication.",
+            "La ==police municipale== : fonctionnaires **territoriaux**, sous l’autorité du ==maire== (art. **L. 511-1**). Ils sont ==APJA==, __pas__ OPJ. Dès **3 agents** (ou sur demande du maire), une convention de coordination lie maire, préfet et procureur."
           ]
         }
       ],
       table: {
-        caption: "Trois forces, trois rattachements.",
-        headers: ["", "Police nationale", "Gendarmerie nationale", "Police municipale"],
+        caption: "Trois forces, trois rattachements — tableau à mémoriser.",
+        headers: ["", "Police nationale", "Gendarmerie", "Police municipale"],
         rows: [
-          ["Statut", "Fonctionnaires civils de l’État", "Militaires", "Fonctionnaires territoriaux"],
-          ["Autorité d’emploi", "Ministre de l’Intérieur ; magistrats pour la police judiciaire", "Ministre de l’Intérieur ; ministre des Armées pour les missions militaires ; magistrats pour la police judiciaire", "Maire"],
-          ["Territoire", "Zones attribuées à la police, en pratique les agglomérations", "Particulièrement le rural, le périurbain et les voies de communication", "La commune, dans les limites fixées par la loi"],
-          ["Qualité pénale usuelle", "OPJ, APJ ou APJA selon le cas", "OPJ ou APJ selon le grade et l’habilitation", "APJA"],
-          ["Texte de base", "CSI, L. 411-1 et R. 411-2", "CSI, L. 421-1 et L. 421-2", "CSI, L. 511-1"]
+          ["**Statut**", "Fonctionnaires civils de l’État", "**Militaires**", "Fonctionnaires territoriaux"],
+          ["**Autorité**", "Intérieur · magistrats (PJ)", "Intérieur · Armées (militaire) · magistrats (PJ)", "==Maire=="],
+          ["**Territoire**", "Zones police (agglomérations)", "Rural, périurbain, voies", "La **commune**"],
+          ["**Qualité**", "OPJ / APJ / APJA", "OPJ / APJ", "==APJA=="],
+          ["**Texte**", "L. 411-1 · R. 411-2", "L. 421-1 · L. 421-2", "L. 511-1"]
         ]
-      }
+      },
+      retenir: [
+        "PN = civils État · GN = militaires · PM = territoriaux / maire / APJA"
+      ]
     },
     {
       id: "ministere",
       title: "Le ministère de l’Intérieur",
-      intro: "Le ministère de l’Intérieur siège place Beauvau, à Paris. Pour le concours, l’essentiel est de savoir qui commande qui, et de ne pas déplacer la police judiciaire dans le mauvais ministère.",
+      intro: "Place ==Beauvau==. Pour le concours : savoir **qui commande qui**, et ne pas placer la police judiciaire dans le mauvais ministère.",
       sections: [
         {
+          kind: "rule",
           title: "Ce que le ministre dirige",
           paragraphs: [
-            "Le ministre de l’Intérieur a autorité sur la police nationale. Il a aussi autorité sur la gendarmerie nationale pour son organisation, sa gestion, sa mise en condition d’emploi et l’infrastructure qui lui est nécessaire. La direction générale de la sécurité intérieure relève également de lui, sans être une direction de la police nationale.",
-            "Dans chaque département, le préfet représente l’État et l’autorité administrative. Il a autorité sur les services de police pour la police administrative. Le préfet de police de Paris et le préfet de police des Bouches-du-Rhône ont des compétences propres. Aucun des deux n’est un commissaire « au sommet de la hiérarchie » : le préfet n’appartient pas aux corps actifs."
+            "Le ministre de l’==Intérieur== a autorité sur la **police nationale** et, pour organisation / gestion / emploi, sur la **gendarmerie**. La ==DGSI== relève aussi de lui, sans être une direction de la PN.",
+            "Le ==préfet== représente l’État : autorité pour la police **administrative**. Le préfet de police (Paris, Bouches-du-Rhône) n’est __pas__ un commissaire au sommet de la hiérarchie."
           ]
         },
         {
-          title: "Le ministère de la Justice",
+          kind: "trap",
+          title: "Ne pas confondre avec la Justice",
+          lead: "Le garde des Sceaux __ne gère pas__ les commissariats.",
           paragraphs: [
-            "Le garde des Sceaux ne gère pas les commissariats. Le ministère de la Justice porte le parquet, les juridictions et l’administration pénitentiaire. Le procureur de la République dirige l’action publique et la police judiciaire sur son ressort. Le juge d’instruction dirige les commissions rogatoires. Confondre les deux ministères est une erreur classique : l’un administre la police, l’autre dirige l’enquête quand elle est judiciaire."
+            "Le ministère de la ==Justice== porte le parquet, les juridictions et l’administration pénitentiaire. Le **procureur** dirige l’action publique et la police judiciaire. Le **juge d’instruction** dirige les commissions rogatoires."
           ],
           list: [
-            "Code de la sécurité intérieure : institution, missions, déontologie.",
-            "Code de procédure pénale : enquête, qualités d’OPJ, d’APJ et d’APJA, garde à vue.",
-            "Code pénal : infractions et peines."
+            "==CSI== : institution, missions, déontologie.",
+            "==CPP== : enquête, OPJ / APJ / APJA, garde à vue.",
+            "==Code pénal== : infractions et peines."
           ]
         }
+      ],
+      retenir: [
+        "Intérieur administre la police · Justice dirige l’enquête judiciaire",
+        "CSI / CPP / Code pénal : trois codes, trois rôles"
       ]
     }
   ];

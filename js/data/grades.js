@@ -7,17 +7,17 @@
     {
       id: "cea",
       title: "Encadrement et d’application",
-      text: "Trois grades : gardien de la paix, brigadier-chef et major. C’est le corps du concours de gardien de la paix, souvent appelé corps des gradés et gardiens. Ces policiers sont au contact du public : aide, prévention, constatation des infractions, en voie publique, en enquête, en renseignement, en intervention ou en maintien de l’ordre."
+      text: "**Trois grades** : ==gardien de la paix==, ==brigadier-chef== et ==major==. C’est le corps du concours. Au contact du public : aide, prévention, constatation des infractions."
     },
     {
       id: "cc",
       title: "Commandement",
-      text: "Trois grades : capitaine, commandant et commandant divisionnaire. Le corps est celui des officiers. Pendant quatre ans après la titularisation, le capitaine porte l’appellation de lieutenant : ce n’est pas un grade de plus. Les officiers commandent au quotidien, secondent ou suppléent les commissaires et encadrent le corps d’encadrement et d’application."
+      text: "**Trois grades** : ==capitaine==, ==commandant== et ==commandant divisionnaire==. Pendant **4 ans**, le capitaine porte l’appellation de ==lieutenant== : ce n’est __pas__ un grade de plus."
     },
     {
       id: "ccd",
       title: "Conception et de direction",
-      text: "Trois grades : commissaire, commissaire divisionnaire et commissaire général. Les commissaires dirigent les services et en ont la responsabilité opérationnelle et organique. Ils ont autorité sur les personnels affectés. Le commissaire général est le grade le plus élevé. Au-dessus se trouvent des emplois de direction, qui ne sont pas des grades."
+      text: "**Trois grades** : ==commissaire==, ==commissaire divisionnaire== et ==commissaire général== (grade le plus élevé). Au-dessus : des ==emplois== de direction, qui ne sont __pas__ des grades."
     }
   ];
 
@@ -25,22 +25,22 @@
     {
       tone: "",
       title: "Police scientifique, hors hiérarchie active",
-      text: "Deux corps distincts des trois corps actifs travaillent au service national de police scientifique. Les ingénieurs : ingénieur, ingénieur principal, ingénieur en chef. Les techniciens : technicien, technicien principal, technicien en chef. Ils ne s’intercalent pas entre le gardien et le commissaire."
+      text: "Deux corps **distincts** des trois corps actifs au SNPS. Ingénieurs et techniciens. Ils ne s’intercalent __pas__ entre le gardien et le commissaire."
     },
     {
       tone: "alert",
       title: "Grade, échelon, appellation, emploi",
-      text: "Le grade place dans le corps. L’échelon fait avancer dans le même grade, en principe à l’ancienneté. Une appellation change le titre ou le galon sans créer un grade. Un emploi de direction ou fonctionnel est une fonction, pourvue par détachement : elle ne s’ajoute pas à la liste des grades."
+      text: "==Grade== : place dans le corps. ==Échelon== : avance dans le même grade. ==Appellation== : titre ou galon sans créer un grade. ==Emploi== : fonction par détachement, hors liste des grades."
     },
     {
       tone: "alert",
       title: "Le brigadier n’existe plus",
-      text: "Le décret n° 2023-676 a supprimé le grade de brigadier le 1er août 2023. L’ordre du corps d’encadrement et d’application est : gardien de la paix, brigadier-chef, major. Au titre des années 2024, 2025 et 2026, les promotions de gardien à brigadier-chef sont suspendues. Elles reprennent à compter de 2027. Jusqu’au 31 décembre 2028, le grade de brigadier-chef comprend encore une classe normale et une classe supérieure."
+      text: "Depuis le ==1er août 2023== : plus de grade de brigadier. Ordre CEA : **gardien → brigadier-chef → major**. Promotions au brigadier-chef suspendues pour ==2024, 2025 et 2026== ; reprise en **2027**."
     },
     {
       tone: "",
       title: "Réserve opérationnelle",
-      text: "Elle comprend quatre catégories : policier adjoint réserviste ; gardien de la paix, brigadier-chef et major réservistes ; capitaine et commandant réservistes ; commissaire et commissaire divisionnaire réservistes. Les brigadiers-chefs et majors réservistes sont les gradés réservistes."
+      text: "Quatre catégories : PA réserviste · CEA réservistes · officiers réservistes · commissaires réservistes. Les brigadiers-chefs et majors réservistes sont les **gradés** réservistes."
     }
   ];
 

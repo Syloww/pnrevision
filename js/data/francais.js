@@ -20,156 +20,230 @@
     {
       id: "orthographe",
       title: "Orthographe",
-      intro: "Le concours sanctionne les graphies que l’on confond en écrivant vite : doubles consonnes, accents, et mots qui n’ont pas la forme de leur faux ami.",
+      intro: "Le concours sanctionne les graphies que l’on confond en écrivant vite : ==doubles consonnes==, accents, et mots qui n’ont pas la forme de leur faux ami.",
       sections: [
         {
-          title: "Réflexes utiles",
+          kind: "rule",
+          title: "Graphies à figer",
+          lead: "Apprenez le mot **entier**, pas seulement la lettre douteuse.",
           list: [
-            "Accueil prend -ueill, comme feuille. On n’écrit pas « acceuil ».",
-            "Développement prend deux p, comme appeler au futur « j’appellerai » n’est pas le même mot : développement vient de développer.",
-            "Parmi, malgré et volontiers n’ont pas de s final.",
-            "Exorbitant n’a pas de h : il vient de l’orbite, pas d’« exhorter ».",
-            "On écrit langage, avec un a. Language est l’anglais.",
-            "Le trait d’union et le t euphonique : « parle-t-il », « va-t-il ». On n’écrit pas « parle-il »."
+            "==Accueil== prend **-ueill**, comme feuille. On n’écrit __jamais__ `acceuil`.",
+            "==Développement== prend **deux p** : `développer` → `développement`.",
+            "==Parmi==, ==malgré== et ==volontiers== n’ont **pas de s** final.",
+            "==Exorbitant== n’a **pas de h** : il vient de l’orbite, pas d’`exhorter`.",
+            "On écrit ==langage==, avec un **a**. `Language` est l’anglais."
+          ]
+        },
+        {
+          kind: "trap",
+          title: "T euphonique",
+          list: [
+            "Entre un verbe en **-e** et `il` / `elle` / `on` : ==parle-t-il==, ==va-t-il==.",
+            "On n’écrit __pas__ `parle-il`. Le **t** est encadré de traits d’union."
           ]
         }
+      ],
+      retenir: [
+        "`accueil`, `développement`, `parmi`, `malgré`, `volontiers`, `exorbitant`, `langage`",
+        "Interrogation : ==verbe-t-pronom=="
       ]
     },
     {
       id: "homophones",
       title: "Homophones",
-      intro: "Deux mots se prononcent pareil et ne s’écrivent pas pareil. On les distingue par la fonction, pas par l’oreille.",
+      intro: "Deux mots se **prononcent** pareil et ne s’**écrivent** pas pareil. On les distingue par la __fonction__, pas par l’oreille.",
       sections: [
         {
-          title: "Les paires du concours",
+          kind: "method",
+          title: "Le test de remplacement",
+          lead: "Si vous pouvez remplacer par **avait** / **était** / **ils avaient**, c’est le verbe.",
           list: [
-            "a / à : « a » est le verbe avoir (on peut le remplacer par avait). « à » est une préposition.",
-            "et / est : « et » relie, « est » est le verbe être.",
-            "on / ont : « on » est un pronom. « ont » est le verbe avoir (ils ont).",
-            "ou / où : « ou » choisit, « où » situe.",
-            "ce / se : « ce » désigne ou annonce. « se » est le pronom réfléchi, devant un verbe.",
-            "ces / ses : « ces » est un démonstratif (ces dossiers-là). « ses » est un possessif (les dossiers de lui).",
-            "quel que / quelque : « quel que » se sépare et s’accorde devant être au subjonctif (« quelle que soit »). « Quelque » est un déterminant ou un adverbe.",
-            "quoique / quoi que : « quoique » signifie bien que. « Quoi que » signifie « quelle que soit la chose que »."
+            "==a== / ==à== : `a` = verbe avoir (**avait**). `à` = préposition.",
+            "==et== / ==est== : `et` relie. `est` = verbe être (**était**).",
+            "==on== / ==ont== : `on` = pronom. `ont` = verbe avoir (**ils avaient**).",
+            "==ou== / ==où== : `ou` choisit. `où` **situe**."
+          ]
+        },
+        {
+          kind: "rule",
+          title: "Ce / se et ces / ses",
+          list: [
+            "==ce== désigne ou annonce. ==se== est le pronom __réfléchi__, devant un verbe : `il se souvient`.",
+            "==ces== = démonstratif (`ces dossiers-là`). ==ses== = possessif (`ses dossiers`)."
+          ]
+        },
+        {
+          kind: "trap",
+          title: "Quel que / quelque et quoique / quoi que",
+          list: [
+            "==Quel que== : **deux mots**, s’accorde devant `être` au subjonctif → `quelle que soit l’heure`.",
+            "`Quelque` en un mot est un **autre** mot (déterminant ou adverbe).",
+            "==Quoique== = **bien que**. ==Quoi que== = « quelle que soit la chose que »."
           ]
         }
+      ],
+      retenir: [
+        "Verbe si on peut dire **avait** / **était** / **ils avaient**",
+        "`quelle que soit` · `quoi que tu dises` · `quoique fatigué`"
       ]
     },
     {
       id: "accords",
       title: "Accords",
-      intro: "On accorde le verbe avec son sujet, l’adjectif avec le nom, et le participe passé selon l’auxiliaire et la place du COD.",
+      intro: "On accorde le verbe avec son **sujet**, l’adjectif avec le **nom**, et le participe passé selon l’==auxiliaire== et la ==place du COD==.",
       sections: [
         {
+          kind: "rule",
           title: "Participe passé",
           list: [
-            "Avec être, le participe s’accorde avec le sujet : « elle est partie ».",
-            "Avec avoir, il ne s’accorde pas si le COD est après le verbe : « elle a rédigé les procès-verbaux ».",
-            "Avec avoir, il s’accorde avec le COD si celui-ci est placé avant : « les procès-verbaux qu’elle a rédigés », « les lettres qu’il a vues ».",
-            "Un verbe pronominal suit la même logique que l’auxiliaire avoir quand le « se » n’est pas le COD. « Elle s’est lavé les mains » : le COD « les mains » est après, pas d’accord. « Elle s’est lavée » : pas d’autre COD, accord avec le sujet.",
-            "« Se succéder » n’a pas de COD. On écrit « les patrouilles se sont succédé »."
+            "Avec **être** : accord avec le __sujet__ → `elle est ==partie==`.",
+            "Avec **avoir**, COD **après** : __pas d’accord__ → `elle a rédigé les procès-verbaux`.",
+            "Avec **avoir**, COD **avant** : accord avec le COD → `les lettres qu’il a ==vues==`."
           ]
         },
         {
-          title: "Adjectifs et « tout »",
+          kind: "example",
+          title: "Verbes pronominaux",
           list: [
-            "L’adjectif de couleur simple s’accorde : « des vestes bleues ». Marron et orange restent invariables : « des chaussures marron ».",
-            "Une couleur composée est invariable : « des vestes bleu marine ».",
-            "Devant un adjectif féminin, « tout » adverbe s’accorde : « elles sont toutes prêtes ». Devant un adjectif masculin, il reste « tout » : « ils sont tout prêts »."
+            "`Elle s’est lavé les mains` : COD `les mains` **après** → pas d’accord.",
+            "`Elle s’est ==lavée==` : pas d’autre COD → accord avec le sujet.",
+            "`Se succéder` n’a **pas** de COD → `les patrouilles se sont ==succédé==`."
+          ]
+        },
+        {
+          kind: "rule",
+          title: "Couleurs et « tout »",
+          list: [
+            "Couleur **simple** : s’accorde → `vestes ==bleues==`. `marron` et `orange` restent __invariables__.",
+            "Couleur **composée** : invariable → `vestes bleu marine`.",
+            "`tout` devant un adjectif **féminin** s’accorde → `elles sont ==toutes== prêtes`. Au masculin : `tout prêts`."
           ]
         }
+      ],
+      retenir: [
+        "**Avoir** + COD avant = accord · **Avoir** + COD après = invariable",
+        "`se succéder` → toujours ==succédé=="
       ]
     },
     {
       id: "conjugaison",
       title: "Conjugaison",
-      intro: "Les pièges portent sur quelques verbes très employés et sur le choix du mode après « si » ou après « il faut que ».",
+      intro: "Les pièges portent sur quelques verbes très employés et sur le choix du mode après ==si== ou après ==il faut que==.",
       sections: [
         {
+          kind: "rule",
           title: "Formes à savoir écrire",
           list: [
-            "Présent : nous faisons, vous faites, ils voient. Pas de « fesons », pas de « voyent ».",
-            "Futur de voir : je verrai (deux r). Conditionnel : je verrais (ai).",
-            "Futur d’envoyer : j’enverrai. On n’écrit pas « j’enverai ».",
-            "Impératif d’aller : « va au poste », mais « vas-y » devant le pronom y.",
-            "Subjonctif : il faut que tu aies, que nous soyons, que vous fassiez. Pas de « soyions »."
+            "Présent : `nous ==faisons==`, `vous ==faites==`, `ils ==voient==`. Pas de `fesons`, pas de `voyent`.",
+            "Futur de **voir** : `je ==verrai==` (**-ai**). Conditionnel : `je ==verrais==` (**-ais**).",
+            "Futur d’**envoyer** : `j’==enverrai==` (deux **r**).",
+            "Impératif d’**aller** : `==va== au poste`, mais `==vas-y==` devant **y**.",
+            "Subjonctif : `il faut que tu ==aies==`, `que nous ==soyons==`, `que vous ==fassiez==`."
           ]
         },
         {
-          title: "Si et le conditionnel",
+          kind: "trap",
+          title: "Après « si »",
+          lead: "On n’écrit __jamais__ un conditionnel juste après **si**.",
           list: [
-            "On n’écrit jamais un conditionnel juste après si. « Si j’aurais su » est fautif.",
-            "Hypothèse sur le passé : si + plus-que-parfait, résultat au conditionnel passé. « Si j’avais su, je serais venu plus tôt. »",
-            "Hypothèse sur le présent : si + imparfait, résultat au conditionnel présent. « S’il pleuvait, la patrouille rentrerait. »"
+            "Fautif : `Si j’==aurais== su`. Correct : `Si j’==avais== su, je serais venu`.",
+            "Présent hypothétique : **si** + imparfait, résultat au conditionnel → `S’il pleuvait, la patrouille rentrerait`."
           ]
         }
+      ],
+      retenir: [
+        "`verrai` (futur) ≠ `verrais` (conditionnel)",
+        "Après **si** : indicatif (imparfait / plus-que-parfait), jamais le conditionnel"
       ]
     },
     {
       id: "grammaire",
       title: "Grammaire",
-      intro: "Identifier la nature d’un mot et sa fonction évite les accords au hasard. La nature dit ce qu’est le mot. La fonction dit ce qu’il fait dans la phrase.",
+      intro: "La **nature** dit ce qu’est le mot. La **fonction** dit ce qu’il fait dans la phrase. C’est la fonction qui commande l’accord.",
       sections: [
         {
+          kind: "rule",
           title: "Fonctions fréquentes",
           list: [
-            "Sujet : ce qui commande l’accord du verbe. « La patrouille rentre. »",
-            "COD : complète directement un verbe. « Le gardien rédige le procès-verbal. » On peut demander « rédige quoi ? ».",
-            "COI : complète avec une préposition. « Il parle à la plaignante. »",
-            "Attribut du sujet : après un verbe d’état, il qualifie le sujet. « Le major est expérimenté. »",
-            "Un adverbe (« rapidement », « hier ») ne s’accorde pas. Il modifie un verbe, un adjectif ou un autre adverbe."
+            "==Sujet== : commande l’accord du verbe. `La patrouille rentre.`",
+            "==COD== : complète **sans** préposition. `Le gardien rédige ==le procès-verbal==` → « rédige quoi ? ».",
+            "==COI== : complète **avec** préposition. `Il parle ==à la plaignante==`.",
+            "==Attribut du sujet== : après un verbe d’état. `Le major est ==expérimenté==`.",
+            "Un ==adverbe== (`rapidement`, `hier`) est __invariable__."
           ]
         }
+      ],
+      retenir: [
+        "Demander **qui ?** / **quoi ?** pour le COD, **à qui ?** / **de quoi ?** pour le COI"
       ]
     },
     {
       id: "vocabulaire",
       title: "Vocabulaire",
-      intro: "Les paronymes se ressemblent et ne disent pas la même chose. Dans un procès-verbal, la confusion change le sens de l’infraction.",
+      intro: "Les **paronymes** se ressemblent et ne disent pas la même chose. Dans un procès-verbal, la confusion change le sens de l’infraction.",
       sections: [
         {
+          kind: "compare",
           title: "Paires à ne plus confondre",
           list: [
-            "Infraction : violation de la loi pénale. Effraction : fait de forcer une fermeture ou une clôture.",
-            "Éminent : qui s’élève au-dessus des autres, remarquable. Imminent : qui va se produire tout de suite.",
-            "Éruption : jaillissement. Irruption : entrée soudaine.",
-            "Censé : supposé. « Il est censé arriver à 8 heures. » Sensé : raisonnable. « Un avis sensé. »",
-            "Davantage : plus. D’avantages : des bénéfices, au pluriel, est un autre groupe de mots.",
-            "Session : une période de réunion. Cession : le fait de céder."
+            "==Infraction== : violation de la loi pénale. ==Effraction== : forcer une fermeture ou une clôture.",
+            "==Éminent== : remarquable. ==Imminent== : sur le point de se produire.",
+            "==Éruption== : jaillissement. ==Irruption== : entrée soudaine.",
+            "==Censé== : **supposé** (`il est censé arriver`). ==Sensé== : **raisonnable**.",
+            "==Davantage== (= plus) ≠ `d’avantages` (des bénéfices).",
+            "==Session== : période de réunion. ==Cession== : fait de céder."
           ]
         }
+      ],
+      retenir: [
+        "Vol **avec** ==effraction== · danger ==imminent== · juriste ==éminent== · avis ==sensé=="
       ]
     },
     {
       id: "syntaxe",
       title: "Syntaxe",
-      intro: "Certaines tournures très répandues à l’oral sont tenues pour fautives à l’écrit administratif.",
+      intro: "Certaines tournures très répandues à l’oral sont tenues pour **fautives** à l’écrit administratif.",
       sections: [
         {
-          title: "Constructions",
+          kind: "trap",
+          title: "Constructions interdites au concours",
           list: [
-            "On ne dit pas « malgré que ». On écrit « bien que » + subjonctif, ou « malgré » + nom : « malgré son retard ».",
-            "Après que est suivi de l’indicatif : « après qu’il est parti ». Le subjonctif, ici, est une erreur de concours.",
-            "Pallier se construit sans à : « pallier le manque », pas « pallier au manque ».",
-            "Avoir besoin se construit avec dont, pas avec que : « les documents dont j’ai besoin ».",
-            "Demi devant le nom est invariable et prend un trait d’union : « une demi-heure ». Après le nom, il s’accorde : « deux heures et demie »."
+            "Pas de `malgré que`. On écrit ==bien que== + **subjonctif**, ou ==malgré== + nom : `malgré son retard`.",
+            "==Après que== + **indicatif** : `après qu’il ==est== parti`. Le subjonctif est une erreur de concours.",
+            "==Pallier== sans **à** : `pallier le manque`, pas `pallier au manque`.",
+            "`Avoir besoin` → relatif ==dont== : `les documents ==dont== j’ai besoin`."
+          ]
+        },
+        {
+          kind: "rule",
+          title: "Demi",
+          list: [
+            "Devant le nom : __invariable__ + trait d’union → `une ==demi-heure==`.",
+            "Après le nom : s’accorde → `deux heures et ==demie==`."
           ]
         }
+      ],
+      retenir: [
+        "`bien que` + subjonctif · `après que` + indicatif · `pallier quelque chose` · `dont j’ai besoin`"
       ]
     },
     {
       id: "comprehension",
       title: "Compréhension",
-      intro: "On répond avec le texte, pas avec ce que l’on sait par ailleurs. Si le texte dit qu’un brigadier-chef transmet la procédure, la question porte sur ce qu’il fait dans le texte, même si un autre brigadier-chef pourrait être OPJ.",
+      intro: "On répond avec le **texte**, pas avec ce que l’on sait par ailleurs. Même si un brigadier-chef peut être OPJ, la question porte sur ce que ==ce texte== dit.",
       sections: [
         {
-          title: "Méthode",
+          kind: "method",
+          title: "Trois gestes",
           list: [
-            "Lire la question avant de relire le passage, puis retrouver la phrase exacte.",
-            "Écarter la réponse qui ajoute une information absente.",
-            "Repérer les négations et les limites : « seulement », « même si », « avant 18 heures »."
+            "Lire la **question** avant de relire le passage, puis retrouver la __phrase exacte__.",
+            "Écarter la réponse qui **ajoute** une information absente.",
+            "Repérer les limites : ==seulement==, ==même si==, ==avant 18 heures==."
           ]
         }
+      ],
+      retenir: [
+        "La bonne réponse est **dans** le texte · toute info ajoutée est un piège"
       ]
     }
   ];

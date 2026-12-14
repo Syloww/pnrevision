@@ -15,119 +15,159 @@
     {
       id: "vocabulaire",
       title: "Vocabulaire courant et policier",
-      intro: "Les corrigés retiennent l’anglais britannique, usuel dans les épreuves françaises. Quand l’orthographe américaine est acceptée, elle est indiquée dans la réponse. Les grades français ne se traduisent pas mot à mot : officer désigne un policier en général, pas forcément un officier du corps de commandement.",
+      intro: "Les corrigés retiennent l’anglais **britannique**. `officer` désigne un policier en général, __pas__ forcément un officier du corps de commandement.",
       sections: [
         {
+          kind: "rule",
           title: "Mots de l’enquête",
           list: [
-            "Suspect : la personne soupçonnée. Witness : le témoin. Victim : la victime.",
-            "Evidence : un élément de preuve. Le mot est le plus souvent indénombrable : on dit a piece of evidence, pas « an evidence ».",
-            "Statement : la déposition, la déclaration écrite. Warrant : le mandat. A search warrant : un mandat de perquisition.",
-            "Custody : la garde à vue, au sens de police custody. To be placed in custody.",
-            "To arrest : interpeller, arrêter. Arrest est aussi le nom : an arrest.",
-            "Fine : l’amende. Sentence : la peine prononcée, pas la phrase. Prosecutor, ou public prosecutor : le procureur.",
-            "Patrol : la patrouille. Headquarters : le siège, l’état-major. Offence (britannique) ou offense (américain) : l’infraction."
+            "==Suspect== : personne soupçonnée. ==Witness== : témoin. ==Victim== : victime.",
+            "==Evidence== : preuve (souvent __indénombrable__) → `a piece of evidence`, pas `an evidence`.",
+            "==Statement== : déposition. ==Warrant== : mandat. `a ==search warrant==` : mandat de perquisition.",
+            "==Custody== : garde à vue → `to be placed in custody`.",
+            "`to ==arrest==` : interpeller. ==Fine== : amende. ==Sentence== : **peine** (pas la phrase).",
+            "==Prosecutor== / `public prosecutor` : procureur. ==Patrol== : patrouille."
           ]
         },
         {
+          kind: "compare",
           title: "Trois vols à ne pas mélanger",
           list: [
-            "Theft : le vol, le fait de prendre le bien d’autrui.",
-            "Robbery : le vol avec violence ou menace sur une personne.",
-            "Burglary : le cambriolage, l’introduction dans un lieu pour y voler."
+            "==Theft== : vol (prendre le bien d’autrui).",
+            "==Robbery== : vol **avec violence ou menace** sur une personne.",
+            "==Burglary== : **cambriolage** (entrer dans un lieu pour voler)."
           ]
         },
         {
-          title: "Faux amis fréquents",
+          kind: "trap",
+          title: "Faux amis",
           list: [
-            "Actually signifie « en fait », pas « actuellement ». Currently signifie « actuellement ».",
-            "Eventually signifie « finalement », pas « éventuellement ». Possibly ou perhaps rend « éventuellement ».",
-            "Sensible signifie « raisonnable », pas « sensible ». Sensitive signifie « sensible ».",
-            "To charge someone : poursuivre, inculper. Ce n’est pas seulement « charger » un véhicule."
+            "`==Actually==` = **en fait**, pas « actuellement ». Actuellement → `==currently==`.",
+            "`==Eventually==` = **finalement**, pas « éventuellement » → `possibly` / `perhaps`.",
+            "`==Sensible==` = **raisonnable**. Sensible (FR) → `==sensitive==`.",
+            "`to charge someone` = **inculper**, pas seulement « charger » un véhicule."
           ]
         }
+      ],
+      retenir: [
+        "`theft` / `robbery` / `burglary` · `custody` · `search warrant`",
+        "`actually` ≠ actuellement · `sensible` ≠ sensible"
       ]
     },
     {
       id: "grammaire",
       title: "Grammaire",
-      intro: "Quelques mécanismes reviennent dans tous les QCM : le présent, le présent perfect, le passif, les modaux et les prépositions.",
+      intro: "Cinq mécanismes reviennent dans tous les QCM : présent, ==present perfect==, passif, modaux, comparatif.",
       sections: [
         {
-          title: "À tenir",
+          kind: "rule",
+          title: "Temps et voix",
           list: [
-            "Présent simple : habitude ou vérité. He works at the station. Présent be + -ing : action en cours. He is writing a statement.",
-            "Present perfect : have + participe passé, lien avec maintenant. She has worked here since 2020. Since + point de départ. For + durée.",
-            "Past simple : action datée et close. She worked here in 2020.",
-            "Passif : be + participe passé. The suspect was arrested. L’acteur, s’il est dit, est introduit par by.",
-            "Must : obligation ou quasi-certitude. Don’t have to : absence d’obligation, pas interdiction. Must not : interdiction.",
-            "Comparatif court : shorter than. Comparatif long : more serious than. Superlatif : the most serious."
+            "**Présent simple** : habitude → `He works at the station.` **Be + -ing** : en cours → `He is writing a statement.`",
+            "==Present perfect== : `have` + participe, lien avec maintenant → `She has worked here ==since== 2020`.",
+            "`==Since==` + point de départ. `==For==` + durée.",
+            "**Past simple** : action datée et close → `She worked here in 2020.`",
+            "**Passif** : `be` + participe → `The suspect was ==arrested==` (+ `by` pour l’acteur)."
+          ]
+        },
+        {
+          kind: "trap",
+          title: "Modaux et comparatif",
+          list: [
+            "`==must==` : obligation. `==must not==` : **interdiction**. `==don’t have to==` : simple absence d’obligation.",
+            "Comparatif long : `more serious ==than==`. Superlatif : `the most serious`."
           ]
         }
+      ],
+      retenir: [
+        "`since` / `for` · `must not` ≠ `don’t have to` · passif = `be` + participe"
       ]
     },
     {
       id: "conjugaison",
       title: "Temps et concordance",
-      intro: "Le choix du temps dit si le fait est habituel, en cours, daté, ou encore relié au présent.",
+      intro: "Le choix du temps dit si le fait est **habituel**, **en cours**, **daté**, ou encore relié au présent.",
       sections: [
         {
-          title: "Formes irrégulières utiles",
+          kind: "rule",
+          title: "Irréguliers utiles",
           list: [
-            "Write, wrote, written. Take, took, taken. See, saw, seen. Break, broke, broken.",
-            "Go, went, gone. Be : was / were au prétérit, been au participe.",
-            "Après if pour une hypothèse présente : if + prétérit, would + base verbale. If he knew the address, he would tell us. Pas « if he would know »."
+            "`write / wrote / ==written==` · `take / took / taken` · `see / saw / seen` · `break / broke / ==broken==`",
+            "`go / went / gone` · `be` : `was/were` · `been`"
+          ]
+        },
+        {
+          kind: "trap",
+          title: "Hypothèse avec if",
+          lead: "On n’écrit __pas__ `if` + `would`.",
+          list: [
+            "Hypothèse présente : `if` + **prétérit**, résultat `would` + base → `If he ==knew== the address, he would tell us.`"
           ]
         }
+      ],
+      retenir: [
+        "`If he knew, he would tell` · jamais `if he would know`"
       ]
     },
     {
       id: "expressions",
       title: "Expressions courantes",
-      intro: "Ces formules servent à l’accueil, à la patrouille et au compte rendu. Elles sont courtes : on les apprend entières.",
+      intro: "Ces formules se mémorisent **entières**. Elles servent à l’accueil, à la patrouille et au compte rendu.",
       sections: [
         {
-          title: "Formules",
+          kind: "example",
+          title: "Formules à apprendre",
           list: [
-            "Can I see your ID, please? : puis-je voir votre pièce d’identité ?",
-            "You are under arrest. : vous êtes en état d’arrestation.",
-            "You have the right to remain silent. : vous avez le droit de garder le silence.",
-            "Please step out of the vehicle. : veuillez descendre du véhicule.",
-            "I would like to report a theft. : je souhaite déclarer un vol.",
-            "Could you say that again, please? : pouvez-vous répéter ?"
+            "`==Can I see your ID, please?==` → pièce d’identité",
+            "`==You are under arrest.==` → état d’arrestation",
+            "`==You have the right to remain silent.==` → droit de garder le silence",
+            "`==Please step out of the vehicle.==` → descendre du véhicule",
+            "`==I would like to report a theft.==` → déclarer un vol",
+            "`Could you say that again, please?` → répéter"
           ]
         }
+      ],
+      retenir: [
+        "`under arrest` · `remain silent` · `step out of the vehicle` · `report a theft`"
       ]
     },
     {
       id: "traduction",
       title: "Traduire",
-      intro: "On traduit le sens de la situation, pas chaque mot. « Interpeller » un suspect, dans un compte rendu, se rend le plus souvent par to arrest. « Garde à vue » se rend par custody, pas par « guard ».",
+      intro: "On traduit le **sens** de la situation. « Interpeller » un suspect → le plus souvent `to ==arrest==`. « Garde à vue » → `==custody==`, pas `guard`.",
       sections: [
         {
+          kind: "trap",
           title: "Pièges de traduction",
           list: [
-            "La peine : the sentence. La phrase grammaticale se dit aussi sentence, d’où la confusion. Dans un jugement, c’est la peine.",
-            "Une amende : a fine. Fine comme adjectif signifie très bien, ou fin. Le contexte tranche.",
-            "Un témoin : a witness. To witness est le verbe « être témoin de ».",
-            "Actuellement : currently, ou at the moment. Pas actually."
+            "La **peine** : `the ==sentence==` (dans un jugement). Faux ami avec « phrase ».",
+            "Une **amende** : `a ==fine==`. Comme adjectif, `fine` = très bien / fin.",
+            "Un **témoin** : `a ==witness==`. `to witness` = être témoin de.",
+            "**Actuellement** : `==currently==` / `at the moment`. __Pas__ `actually`."
           ]
         }
+      ],
+      retenir: [
+        "`arrest` / `custody` / `sentence` / `fine` / `currently`"
       ]
     },
     {
       id: "comprehension",
       title: "Compréhension écrite",
-      intro: "Le texte court raconte une scène. On souligne qui fait quoi, dans quel ordre, et on refuse la réponse qui ajoute un fait absent.",
+      intro: "Le texte court raconte une scène. On repère **qui** fait **quoi**, dans quel ordre, et on refuse toute réponse qui ==ajoute== un fait absent.",
       sections: [
         {
+          kind: "method",
           title: "Ordre des faits",
           list: [
-            "Repérer le sujet de chaque verbe au passif : was arrested, was placed, will be sent.",
-            "Who, what, where, when suffisent pour la plupart des questions.",
-            "Un mot de vocabulaire inconnu s’éclaire souvent par la phrase suivante."
+            "Repérer le sujet de chaque verbe au **passif** : `was arrested`, `was placed`, `will be sent`.",
+            "`Who` / `what` / `where` / `when` suffisent pour la plupart des questions.",
+            "Un mot inconnu s’éclaire souvent par la __phrase suivante__."
           ]
         }
+      ],
+      retenir: [
+        "Répondre avec le texte · écarter l’info ajoutée"
       ]
     }
   ];

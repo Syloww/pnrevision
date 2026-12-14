@@ -33,6 +33,18 @@ function fail(message) {
 if (PN.canon("  The Witness. ") !== "the witness") fail("canon anglais");
 if (PN.canon("à") === PN.canon("a")) fail("les accents ne doivent pas disparaître");
 if (!PN.insigniaSvg({ style: "lezarde", count: 2 }).includes("<svg")) fail("insigne");
+if (!PN.rich("**gras** et ==sur== et __sous__ et `code`").includes("<strong>gras</strong>")) fail("rich gras");
+if (!PN.rich("==sur==").includes('<mark class="hl">sur</mark>')) fail("rich surlignage");
+if (!PN.rich("__sous__").includes('<span class="u">sous</span>')) fail("rich souligné");
+if (PN.rich("<script>").includes("<script>")) fail("rich doit échapper le HTML");
+["fichesFrancais", "fichesAnglais", "fichesInstitution"].forEach(function (key) {
+  (PN[key] || []).forEach(function (fiche) {
+    if (!fiche.retenir || !fiche.retenir.length) fail(key + " sans retenir : " + fiche.id);
+    (fiche.sections || []).concat(fiche.sectionsAfter || []).forEach(function (section) {
+      if (!section.kind) fail("section sans kind : " + fiche.id + " / " + section.title);
+    });
+  });
+});
 
 const ids = new Set();
 PN.questions.forEach(function (question) {

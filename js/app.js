@@ -65,35 +65,74 @@
       "</nav>";
   }
 
-  function sectionHtml(section) {
-    return "<h3>" + PN.esc(section.title) + "</h3>" +
-      (section.paragraphs || []).map(function (p) { return "<p>" + PN.esc(p) + "</p>"; }).join("") +
-      (section.list ? "<ul>" + section.list.map(function (item) { return "<li>" + PN.esc(item) + "</li>"; }).join("") + "</ul>" : "");
+  function kindLabel(kind) {
+    if (kind === "rule") return "Règle";
+    if (kind === "example") return "Exemple";
+    if (kind === "trap") return "Piège";
+    if (kind === "remember") return "À retenir";
+    if (kind === "method") return "Méthode";
+    if (kind === "compare") return "Comparer";
+    return "";
+  }
+
+  function sectionHtml(section, chapter) {
+    const kind = section.kind || "";
+    const label = kindLabel(kind);
+    const head =
+      (chapter ? '<p class="chapter-tag">Chapitre ' + chapter + "</p>" : "") +
+      (label ? '<p class="block-tag block-tag-' + kind + '">' + label + "</p>" : "") +
+      "<h3>" + PN.rich(section.title) + "</h3>";
+    return '<section class="lesson-block' + (kind ? " kind-" + kind : "") + '">' + head +
+      (section.lead ? '<p class="block-lead">' + PN.rich(section.lead) + "</p>" : "") +
+      (section.paragraphs || []).map(function (p) { return "<p>" + PN.rich(p) + "</p>"; }).join("") +
+      (section.list ? '<ul class="lesson-list">' + section.list.map(function (item) {
+        return "<li>" + PN.rich(item) + "</li>";
+      }).join("") + "</ul>" : "") +
+      "</section>";
   }
 
   function tableHtml(table) {
     if (!table) return "";
-    return '<div class="table-wrap"><table class="compare"><caption>' + PN.esc(table.caption || "") +
-      "</caption><thead><tr>" + table.headers.map(function (cell) { return "<th>" + PN.esc(cell) + "</th>"; }).join("") +
+    return '<div class="table-wrap"><table class="compare"><caption>' + PN.rich(table.caption || "") +
+      "</caption><thead><tr>" + table.headers.map(function (cell) { return "<th>" + PN.rich(cell) + "</th>"; }).join("") +
       "</tr></thead><tbody>" + table.rows.map(function (row) {
-        return "<tr>" + row.map(function (cell) { return "<td>" + PN.esc(cell) + "</td>"; }).join("") + "</tr>";
+        return "<tr>" + row.map(function (cell) { return "<td>" + PN.rich(cell) + "</td>"; }).join("") + "</tr>";
       }).join("") + "</tbody></table></div>";
   }
 
   function notesHtml(notes) {
     return (notes || []).map(function (note) {
       return '<aside class="callout' + (note.tone === "alert" ? " callout-alert" : "") + '"><strong>' +
-        PN.esc(note.title) + "</strong><p>" + PN.esc(note.text) + "</p></aside>";
+        PN.rich(note.title) + "</strong><p>" + PN.rich(note.text) + "</p></aside>";
     }).join("");
   }
 
-  function renderFiche(fiche) {
+  function retenirHtml(items) {
+    if (!items || !items.length) return "";
+    return '<aside class="retenir"><p class="block-tag block-tag-remember">À retenir</p><ul class="lesson-list">' +
+      items.map(function (item) { return "<li>" + PN.rich(item) + "</li>"; }).join("") +
+      "</ul></aside>";
+  }
+
+  function renderFiche(fiche, chapter) {
+    const sections = fiche.sections || [];
+    const after = fiche.sectionsAfter || [];
     return '<article class="prose panel" id="fiche-' + PN.esc(fiche.id) + '">' +
-      "<h2>" + PN.esc(fiche.title) + "</h2>" +
-      (fiche.intro ? "<p>" + PN.esc(fiche.intro) + "</p>" : "") +
-      (fiche.sections || []).map(sectionHtml).join("") +
+      (chapter ? '<p class="chapter-banner"><span>Chapitre ' + chapter + "</span></p>" : "") +
+      "<h2>" + PN.rich(fiche.title) + "</h2>" +
+      (fiche.intro ? '<p class="fiche-intro">' + PN.rich(fiche.intro) + "</p>" : "") +
+      sections.map(function (section, index) {
+        const num = chapter && (sections.length > 1 || after.length)
+          ? chapter + "." + (index + 1)
+          : "";
+        return sectionHtml(section, num);
+      }).join("") +
       tableHtml(fiche.table) +
-      (fiche.sectionsAfter || []).map(sectionHtml).join("") +
+      after.map(function (section, index) {
+        const num = chapter ? chapter + "." + (sections.length + index + 1) : "";
+        return sectionHtml(section, num);
+      }).join("") +
+      retenirHtml(fiche.retenir) +
       notesHtml(fiche.notes) +
       "</article>";
   }
@@ -159,20 +198,20 @@
     const cards = ladder.map(function (grade) {
       return '<article class="grade-card panel" id="grade-' + grade.id + '" data-group="' + grade.group +
         '" data-kind="' + grade.kind + '"><div class="insigne-block">' + PN.insigniaSvg(grade.insignia) +
-        '<p class="insigne-caption">' + PN.esc(grade.insigniaText) + "</p></div><div>" +
+        '<p class="insigne-caption">' + PN.rich(grade.insigniaText) + "</p></div><div>" +
         '<p class="kicker">' + PN.esc(grade.corpsShort) + " · " + PN.esc(PN.kindLabel(grade.kind)) + "</p>" +
         "<h3>" + PN.esc(grade.name) + "</h3>" +
-        "<p>Appellation usuelle : " + PN.esc(grade.appellation) + ". " + PN.esc(grade.summary) + "</p>" +
-        "<ul class=\"duties\">" + grade.duties.map(function (duty) { return "<li>" + PN.esc(duty) + "</li>"; }).join("") + "</ul>" +
-        "<p class=\"watch\"><strong>Place. </strong>" + PN.esc(grade.position) +
-        (grade.watch ? " " + PN.esc(grade.watch) : "") + "</p></div></article>";
+        "<p>Appellation usuelle : <strong>" + PN.esc(grade.appellation) + "</strong>. " + PN.rich(grade.summary) + "</p>" +
+        "<ul class=\"duties lesson-list\">" + grade.duties.map(function (duty) { return "<li>" + PN.rich(duty) + "</li>"; }).join("") + "</ul>" +
+        "<p class=\"watch\"><strong>Place. </strong>" + PN.rich(grade.position) +
+        (grade.watch ? " " + PN.rich(grade.watch) : "") + "</p></div></article>";
     }).join("");
 
     main.innerHTML = subnavInstitution("") +
       "<h1>Institution et hiérarchie</h1>" +
-      "<p class=\"lead\">L’ordre à retenir va du grade le moins élevé au plus élevé. Les schémas indiquent la structure du galon. Ils ne reproduisent pas le dessin réglementaire, et les CRS portent ces signes sur un fond bleu différent.</p>" +
+      '<p class="lead">L’ordre à retenir va du grade le moins élevé au plus élevé. Les passages <mark class="hl">surlignés</mark> et <strong>en gras</strong> sont les points du concours. Les schémas indiquent la structure du galon, pas le dessin réglementaire.</p>' +
       '<div class="corps-grid">' + PN.corpsTextes.map(function (corps) {
-        return '<article class="corps-card panel"><h2>' + PN.esc(corps.title) + "</h2><p>" + PN.esc(corps.text) + "</p></article>";
+        return '<article class="corps-card panel"><h2>' + PN.esc(corps.title) + "</h2><p>" + PN.rich(corps.text) + "</p></article>";
       }).join("") + "</div>" +
       notesHtml(PN.reperes) +
       '<div class="chips" role="toolbar" aria-label="Filtrer la hiérarchie">' +
@@ -222,28 +261,39 @@
   }
 
   function renderInstitutionFiche(id) {
-    const fiche = PN.fichesInstitution.find(function (item) { return item.id === id; });
+    const index = PN.fichesInstitution.findIndex(function (item) { return item.id === id; });
+    const fiche = index >= 0 ? PN.fichesInstitution[index] : null;
     document.title = (fiche ? fiche.title : "Institution") + " — Préparation Concours Police Nationale";
     if (!fiche) {
       main.innerHTML = subnavInstitution(id) + "<h1>Page introuvable</h1><p><a href=\"#/institution\">Retour à la hiérarchie</a></p>";
       return;
     }
-    main.innerHTML = subnavInstitution(id) + "<h1>" + PN.esc(fiche.title) + "</h1>" + renderFiche(fiche);
+    main.innerHTML = subnavInstitution(id) +
+      "<h1>" + PN.esc(fiche.title) + "</h1>" +
+      '<p class="lead">Lisez le chapitre, retenez les passages surlignés, puis vérifiez avec un QCM.</p>' +
+      renderFiche(fiche, index + 1);
   }
 
   function renderFiches(subject) {
     const fiches = subject === "francais" ? PN.fichesFrancais : PN.fichesAnglais;
     const label = PN.matieres[subject].label;
     document.title = label + " — Préparation Concours Police Nationale";
-    const chips = fiches.map(function (fiche) {
-      return '<button type="button" class="chip" data-scroll="fiche-' + fiche.id + '">' + PN.esc(fiche.title) + "</button>";
+    const chips = fiches.map(function (fiche, index) {
+      return '<button type="button" class="chip" data-scroll="fiche-' + fiche.id + '"><span class="chip-num">' +
+        (index + 1) + "</span> " + PN.esc(fiche.title) + "</button>";
     }).join("");
     main.innerHTML = subnavMatiere(subject, "fiches") +
       "<h1>" + PN.esc(label) + "</h1>" +
-      '<p class="lead">Lisez la règle, puis passez aux exercices pour la vérifier sur une phrase.</p>' +
+      '<p class="lead">Chaque chapitre met en évidence la règle, les exemples et les pièges. Les passages <mark class="hl">surlignés</mark>, <span class="u">soulignés</span> et <strong>en gras</strong> sont ceux à mémoriser avant les exercices.</p>' +
       '<div class="btn-row"><a class="btn btn-primary" href="#/' + subject + '/exercices">Faire des exercices</a></div>' +
+      '<nav class="sommaire panel" aria-label="Sommaire des chapitres"><p class="kicker">Sommaire</p><ol class="sommaire-list">' +
+      fiches.map(function (fiche, index) {
+        return '<li><button type="button" class="sommaire-link" data-scroll="fiche-' + fiche.id +
+          '"><span>Chapitre ' + (index + 1) + "</span><strong>" + PN.esc(fiche.title) + "</strong></button></li>";
+      }).join("") +
+      "</ol></nav>" +
       '<div class="chips">' + chips + "</div>" +
-      fiches.map(renderFiche).join("");
+      fiches.map(function (fiche, index) { return renderFiche(fiche, index + 1); }).join("");
     main.querySelectorAll("[data-scroll]").forEach(function (button) {
       button.addEventListener("click", function () {
         const node = document.getElementById(button.getAttribute("data-scroll"));

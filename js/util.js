@@ -12,6 +12,15 @@
       .replace(/'/g, "&#39;");
   };
 
+  PN.rich = function rich(value) {
+    let text = PN.esc(value);
+    text = text.replace(/==([^=][\s\S]*?)==/g, '<mark class="hl">$1</mark>');
+    text = text.replace(/\*\*([^*][\s\S]*?)\*\*/g, "<strong>$1</strong>");
+    text = text.replace(/__([^_][\s\S]*?)__/g, '<span class="u">$1</span>');
+    text = text.replace(/`([^`]+)`/g, '<code class="ex">$1</code>');
+    return text;
+  };
+
   PN.shuffle = function shuffle(list) {
     const copy = list.slice();
     for (let i = copy.length - 1; i > 0; i -= 1) {
