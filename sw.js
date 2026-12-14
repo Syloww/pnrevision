@@ -1,4 +1,4 @@
-const CACHE = "prepa-pn-v4";
+const CACHE = "prepa-pn-v5";
 const ASSETS = [
   "./",
   "./index.html",
@@ -24,7 +24,31 @@ const ASSETS = [
   "./assets/source-sans-3-700.woff2",
   "./assets/outfit-500.woff2",
   "./assets/outfit-600.woff2",
-  "./assets/outfit-700.woff2"
+  "./assets/outfit-700.woff2",
+  "./assets/grades/cadet.png",
+  "./assets/grades/pa.png",
+  "./assets/grades/gpx-eleve.png",
+  "./assets/grades/gpx-stagiaire.png",
+  "./assets/grades/gpx.png",
+  "./assets/grades/sous-brigadier.png",
+  "./assets/grades/bch.png",
+  "./assets/grades/major.png",
+  "./assets/grades/rulp.png",
+  "./assets/grades/eleve-off.png",
+  "./assets/grades/off-stagiaire.png",
+  "./assets/grades/lieutenant.png",
+  "./assets/grades/capitaine.png",
+  "./assets/grades/commandant.png",
+  "./assets/grades/cmdt-div.png",
+  "./assets/grades/cmdt-fonc.png",
+  "./assets/grades/com-eleve.png",
+  "./assets/grades/commissaire.png",
+  "./assets/grades/divisionnaire.png",
+  "./assets/grades/general.png",
+  "./assets/grades/controleur.png",
+  "./assets/grades/inspecteur.png",
+  "./assets/grades/dsa.png",
+  "./assets/grades/dgpn.png"
 ];
 
 function isShell(url) {

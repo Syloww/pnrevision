@@ -141,6 +141,16 @@
     return '<span class="badge badge-' + kind + '">' + PN.esc(PN.kindLabel(kind)) + "</span>";
   }
 
+  function gradeImage(grade, variant) {
+    if (grade.image) {
+      const cls = variant === "mini" ? "grade-photo grade-photo-mini" : "grade-photo";
+      return '<img class="' + cls + '" src="' + PN.esc(grade.image) + '" alt="Insigne : ' +
+        PN.esc(grade.name) + '" loading="lazy" width="' + (variant === "mini" ? "72" : "180") +
+        '" height="' + (variant === "mini" ? "120" : "300") + '">';
+    }
+    return PN.insigniaSvg(grade.insignia, variant);
+  }
+
   function renderHome() {
     document.title = "Préparation Concours Police Nationale";
     const decks = PN.paquets.map(function (deck) {
@@ -191,13 +201,13 @@
     }).join("");
     const rows = ladder.map(function (grade) {
       return '<button type="button" class="ladder-row" data-jump="grade-' + grade.id + '" data-group="' + grade.group +
-        '" data-kind="' + grade.kind + '">' + PN.insigniaSvg(grade.insignia, "mini") +
+        '" data-kind="' + grade.kind + '">' + gradeImage(grade, "mini") +
         "<span><strong>" + PN.esc(grade.name) + "</strong><br><small>" + PN.esc(grade.position) +
         "</small></span>" + badge(grade.kind) + "</button>";
     }).join("");
     const cards = ladder.map(function (grade) {
       return '<article class="grade-card panel" id="grade-' + grade.id + '" data-group="' + grade.group +
-        '" data-kind="' + grade.kind + '"><div class="insigne-block">' + PN.insigniaSvg(grade.insignia) +
+        '" data-kind="' + grade.kind + '"><div class="insigne-block">' + gradeImage(grade) +
         '<p class="insigne-caption">' + PN.rich(grade.insigniaText) + "</p></div><div>" +
         '<p class="kicker">' + PN.esc(grade.corpsShort) + " · " + PN.esc(PN.kindLabel(grade.kind)) + "</p>" +
         "<h3>" + PN.esc(grade.name) + "</h3>" +

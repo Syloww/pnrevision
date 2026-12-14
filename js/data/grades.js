@@ -47,6 +47,7 @@
   PN.grades = [
     {
       id: "cadet",
+      image: "assets/grades/cadet.png",
       order: 10,
       group: "hors",
       kind: "contractuel",
@@ -65,6 +66,7 @@
     },
     {
       id: "pa",
+      image: "assets/grades/pa.png",
       order: 20,
       group: "hors",
       kind: "contractuel",
@@ -84,6 +86,7 @@
     },
     {
       id: "gpx-eleve",
+      image: "assets/grades/gpx-eleve.png",
       order: 30,
       group: "cea",
       kind: "echelon",
@@ -102,6 +105,7 @@
     },
     {
       id: "gpx-stagiaire",
+      image: "assets/grades/gpx-stagiaire.png",
       order: 40,
       group: "cea",
       kind: "echelon",
@@ -120,6 +124,7 @@
     },
     {
       id: "gpx",
+      image: "assets/grades/gpx.png",
       order: 50,
       rank: 1,
       group: "cea",
@@ -141,6 +146,7 @@
     },
     {
       id: "sous-brigadier",
+      image: "assets/grades/sous-brigadier.png",
       order: 60,
       group: "cea",
       kind: "appellation",
@@ -160,6 +166,7 @@
     },
     {
       id: "bch",
+      image: "assets/grades/bch.png",
       order: 70,
       rank: 2,
       group: "cea",
@@ -180,6 +187,7 @@
     },
     {
       id: "major",
+      image: "assets/grades/major.png",
       order: 80,
       rank: 3,
       group: "cea",
@@ -200,6 +208,7 @@
     },
     {
       id: "rulp",
+      image: "assets/grades/rulp.png",
       order: 90,
       group: "cea",
       kind: "emploi",
@@ -218,6 +227,7 @@
     },
     {
       id: "eleve-off",
+      image: "assets/grades/eleve-off.png",
       order: 100,
       group: "cc",
       kind: "echelon",
@@ -235,6 +245,7 @@
     },
     {
       id: "off-stagiaire",
+      image: "assets/grades/off-stagiaire.png",
       order: 110,
       group: "cc",
       kind: "echelon",
@@ -252,6 +263,7 @@
     },
     {
       id: "lieutenant",
+      image: "assets/grades/lieutenant.png",
       order: 120,
       group: "cc",
       kind: "appellation",
@@ -271,6 +283,7 @@
     },
     {
       id: "capitaine",
+      image: "assets/grades/capitaine.png",
       order: 130,
       rank: 4,
       group: "cc",
@@ -291,6 +304,7 @@
     },
     {
       id: "commandant",
+      image: "assets/grades/commandant.png",
       order: 140,
       rank: 5,
       group: "cc",
@@ -309,6 +323,7 @@
     },
     {
       id: "cmdt-div",
+      image: "assets/grades/cmdt-div.png",
       order: 150,
       rank: 6,
       group: "cc",
@@ -329,6 +344,7 @@
     },
     {
       id: "cmdt-fonc",
+      image: "assets/grades/cmdt-fonc.png",
       order: 160,
       group: "cc",
       kind: "emploi",
@@ -346,6 +362,7 @@
     },
     {
       id: "com-eleve",
+      image: "assets/grades/com-eleve.png",
       order: 170,
       group: "ccd",
       kind: "echelon",
@@ -363,6 +380,7 @@
     },
     {
       id: "commissaire",
+      image: "assets/grades/commissaire.png",
       order: 180,
       rank: 7,
       group: "ccd",
@@ -382,6 +400,7 @@
     },
     {
       id: "divisionnaire",
+      image: "assets/grades/divisionnaire.png",
       order: 190,
       rank: 8,
       group: "ccd",
@@ -400,6 +419,7 @@
     },
     {
       id: "general",
+      image: "assets/grades/general.png",
       order: 200,
       rank: 9,
       group: "ccd",
@@ -420,6 +440,7 @@
     },
     {
       id: "controleur",
+      image: "assets/grades/controleur.png",
       order: 210,
       group: "emploi",
       kind: "emploi",
@@ -438,6 +459,7 @@
     },
     {
       id: "inspecteur",
+      image: "assets/grades/inspecteur.png",
       order: 220,
       group: "emploi",
       kind: "emploi",
@@ -456,6 +478,7 @@
     },
     {
       id: "dsa",
+      image: "assets/grades/dsa.png",
       order: 230,
       group: "emploi",
       kind: "emploi",
@@ -474,6 +497,7 @@
     },
     {
       id: "dgpn",
+      image: "assets/grades/dgpn.png",
       order: 240,
       group: "emploi",
       kind: "emploi",

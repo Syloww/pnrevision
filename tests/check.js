@@ -33,6 +33,10 @@ function fail(message) {
 if (PN.canon("  The Witness. ") !== "the witness") fail("canon anglais");
 if (PN.canon("à") === PN.canon("a")) fail("les accents ne doivent pas disparaître");
 if (!PN.insigniaSvg({ style: "lezarde", count: 2 }).includes("<svg")) fail("insigne");
+PN.grades.forEach(function (grade) {
+  if (!grade.image) fail("grade sans image : " + grade.id);
+  else if (!fs.existsSync(path.join(root, grade.image))) fail("fichier manquant : " + grade.image);
+});
 if (!PN.rich("**gras** et ==sur== et __sous__ et `code`").includes("<strong>gras</strong>")) fail("rich gras");
 if (!PN.rich("==sur==").includes('<mark class="hl">sur</mark>')) fail("rich surlignage");
 if (!PN.rich("__sous__").includes('<span class="u">sous</span>')) fail("rich souligné");
